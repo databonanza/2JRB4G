@@ -17,7 +17,7 @@ Keep the factory body ECU, meter, A/C assembly, window master and security modul
 
 At engine ECU E4 in EWD413U, terminal 27 is MPX2 (orange, body ECU side) and terminal 28 is MPX1 (blue, A/C side through IA1-16). See PDF page 12 and [network map](mpx-network.md).
 
-Use a removable mating harness. Capture both sides with the original ECU installed. Toyota uses ring and bus arrangements, and the schematic does not prove what forwarding occurs inside the ECU. Determine whether the segment needs active forwarding, message generation or a verified passive path before wiring the replacement. Do not join these wires blindly. Two protected BEAN interfaces are a design provision pending measurement.
+Use a removable mating harness. Capture both sides with the original ECU installed. All4Swap's [manual](https://all4swap.com/images/man_en/u707_mpx_altezza_110_en.png) reports internally connected stock ECU MPX terminals. Verify continuity and behavior on the 2001 ECU before selecting a single-wire interface or active forwarding. Do not join these wires blindly. See the [device analysis](all4swap-style-interface.md).
 
 ## Responsibilities
 

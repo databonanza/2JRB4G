@@ -12,7 +12,7 @@ BEAN is a Toyota/Lexus body serial network. CAN is a different protocol and phys
                                                            |
                                                     Pro128 CAN
 
-Keep factory body, A/C, meter and security modules connected. Begin with a listen-only MPX tap. If removing the stock engine ECU breaks a segment, provide the required physical path or an active two-port gateway after verifying topology and timing. The MPX3 window link may require a separate interface. No universal pin joins are implied.
+Keep factory body, A/C, meter and security modules connected. Begin with a listen-only MPX tap. All4Swap's [wiring manual](https://all4swap.com/images/man_en/u707_mpx_altezza_110_en.png) describes internally connected stock ECU MPX terminals. Verify this on the 2001 ECU before selecting a single-port or active two-port design. The MPX3 window link may require a separate interface. See the [device analysis](all4swap-style-interface.md).
 
 ## Hardware
 
