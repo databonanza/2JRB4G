@@ -4,7 +4,7 @@ This design uses the 2002 EWD451U as the starting point. Verify the exact year, 
 
 ## Connection plan
 
-The EWD451U engine ECU connector E4 carries MPX2 at pin 20 (orange) and MPX1 at pin 21 (blue). The A/C side passes through IA3-1. See the [network map](mpx-network.md) for endpoints. The 2001 E4-27 and E7-28 assignments do not apply.
+The EWD451U engine ECU connector E4 carries MPX2 at pin 20 (orange) and MPX1 at pin 21 (blue). The A/C side passes through IA3-1. See the [network map](mpx-network.md) for endpoints. The 2001 E4-27 and E4-28 assignments do not apply.
 
 With power off and the ECU disconnected, check continuity between the two MPX terminals. Capture traffic on both sides with the original system operating. The [All4Swap manual](../../references/archives/all4swap-u707.png) reports internal continuity on supported stock ECUs. Confirm the topology before selecting a single protected BEAN interface or a two-port design.
 

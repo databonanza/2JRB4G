@@ -15,7 +15,7 @@ Keep the factory body ECU, meter, A/C assembly, window master and security modul
 
 ## Harness connection
 
-At the engine ECU in EWD413U, E4-27 is MPX2 (orange, body ECU side) and E7-28 is MPX1 (blue, A/C side through IA1-16). See PDF pages 4 and 12 and [network map](mpx-network.md).
+At the engine ECU in EWD413U, E4-27 is MPX2 (orange, body ECU side) and E4-28 is MPX1 (blue, A/C side through IA1-16). See PDF pages 4 and 12 and [network map](mpx-network.md).
 
 Use a removable mating harness. Capture both sides with the original ECU installed. All4Swap's [manual](https://all4swap.com/images/man_en/u707_mpx_altezza_110_en.png) reports internally connected stock ECU MPX terminals. Verify continuity and behavior on the 2001 ECU before selecting a single-wire interface or active forwarding. Do not join these wires blindly. See the [device analysis](all4swap-style-interface.md).
 

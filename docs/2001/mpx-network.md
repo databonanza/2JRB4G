@@ -9,7 +9,7 @@ The diagram shows MPX ports on multiple modules. Treat the wiring as a set of li
 | Segment | Factory endpoints | Wire |
 |---|---|---|
 | Body to engine | Body ECU B6 pin 7 MPX1 to engine ECU E4 pin 27 MPX2, via 1G pin 1 | O |
-| Engine to A/C | Engine ECU E7 pin 28 MPX1 to A/C assembly A12 pin 1 MPX−, via IA1 pin 16 | L |
+| Engine to A/C | Engine ECU E4 pin 28 MPX1 to A/C assembly A12 pin 1 MPX−, via IA1 pin 16 | L |
 | A/C to meter | A/C A13 pin 8 MPX+ to combination meter C9 pin 21 MPX− | O |
 | Meter to theft deterrent | C9 pin 20 MPX+ to theft deterrent T6 pin 8 MPX2 | L |
 | Theft deterrent to body | T6 pin 7 MPX1 to body ECU B6 pin 5 MPX2 | O |

@@ -16,7 +16,7 @@ The manuals describe different hardware/firmware variants. The product name CANV
 
 ## Candidate vehicle connections
 
-At the stock engine ECU, EWD413U labels MPX2 at E4-27 (orange) and MPX1 at E7-28 (blue). See PDF pages 4 and 12 and the [network map](mpx-network.md). Check the connector identification and cavity view against the car before constructing an adapter.
+At the stock engine ECU, EWD413U labels MPX2 at E4-27 (orange) and MPX1 at E4-28 (blue). See PDF pages 4 and 12 and the [network map](mpx-network.md). Check the connector identification and cavity view against the car before constructing an adapter.
 
 The vendor describes a single-wire MPX connection. If continuity and waveform tests confirm a shared bus on this car, a protected single BEAN transceiver can be tapped onto the intact network with the stock ECU removed. If the ports are isolated or forwarding is required, use a verified two-port design. Do not connect MPX to CAN-H or CAN-L.
 
