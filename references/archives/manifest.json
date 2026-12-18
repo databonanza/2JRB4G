@@ -1,0 +1,50 @@
+[
+  {
+    "file": "all4swap-is300.html",
+    "source": "https://all4swap.com/product/is300",
+    "kind": "static HTML, embedded images; scripts and forms removed",
+    "sha256": "0a7d78dcf6ae21f9a2ce3cc44bf4c1782b4702eb7aa188837f0c218e574cd76e"
+  },
+  {
+    "file": "all4swap-manuals.html",
+    "source": "https://all4swap.com/man",
+    "kind": "static HTML, embedded images; scripts and forms removed",
+    "sha256": "45b1d56b7b78745df0657214954e0a61c2b12dd66b60d5a6a840bbde24143cdf"
+  },
+  {
+    "file": "proefi-pro128.html",
+    "source": "https://proefi.com/product/pro128-ecu/",
+    "kind": "static HTML, embedded images; scripts and forms removed",
+    "sha256": "ceb481e90f5084e066e577f8fcdd7bf8774d37c1e7318a85624e7cb2cebf10dc"
+  },
+  {
+    "file": "all4swap-u707.png",
+    "source": "https://all4swap.com/images/man_en/u707_mpx_altezza_110_en.png",
+    "kind": "original download",
+    "sha256": "869829ef6450169db501c960f15c4c9ca464fc9fcd1b63816f2240f6234f77c3"
+  },
+  {
+    "file": "all4swap-can-mpx.png",
+    "source": "https://all4swap.com/images/man_en/c2e_mpx_altezza_110_en.png",
+    "kind": "original download",
+    "sha256": "d2540f7d1e57ebf06db15ca48f3966eb1c8aa0fd009725eeb5d175e3c2668f2f"
+  },
+  {
+    "file": "beanmpx-master.zip",
+    "source": "https://codeload.github.com/fiztech-code/BeanMPX/zip/refs/heads/master",
+    "kind": "original download",
+    "sha256": "155e8ad1a10dcc097cbdf7f5e8443adc7485278f8c8d23f3a6b53b8af4f5a0eb"
+  },
+  {
+    "file": "is300-2002-2005-ewd451u.pdf",
+    "source": "https://www.2jzgarage.com/wp-content/uploads/2013/04/2002_to_2005_Wiring_Diagram.pdf",
+    "kind": "original download",
+    "sha256": "80fc98b8963068f6ebb0ef0c0ca06a869f0edb6d98d7e70195d4247cae43e45d"
+  },
+  {
+    "file": "is300-2004-ewd545u.pdf",
+    "source": "https://bee-mfg.com/wp-content/uploads/2023/01/IS300-wiring-diagrams-2004.pdf",
+    "kind": "original download",
+    "sha256": "177a58a22619a210a2dbf763ec2f677c27b8e7952d05b5e6aadb64d67daa9a6f"
+  }
+]

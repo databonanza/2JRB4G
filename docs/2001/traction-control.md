@@ -40,7 +40,7 @@ These ProEFI pin assignments come from the Supra guide and require confirmation 
 
 ## Sources
 
-- [Factory diagram](../references/2001_IS300_Wiring_Diagram.pdf), PDF page 23.
+- [Factory diagram](../../references/2001_IS300_Wiring_Diagram.pdf), PDF page 23.
 - [Supra ProEFI installation guide](https://www.diyauto.com/manufacturers/toyota/generations/supra-a80/diys/proefi-install-guide-by-josh-s) — J1 assignments and original installation approach.
 - [ProEFI Pro128 specifications](https://proefi.com/product/pro128-ecu/) — differential wheel-speed capability.
 

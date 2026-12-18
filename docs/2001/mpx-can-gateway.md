@@ -49,7 +49,7 @@ Bench-test with original modules and current-limited power. First compare passiv
 
 ## References
 
-- [Factory EWD413U](../references/2001_IS300_Wiring_Diagram.pdf)
+- [Factory EWD413U](../../references/2001_IS300_Wiring_Diagram.pdf)
 - [ProEFI Pro128 specifications](https://proefi.com/product/pro128-ecu/)
 - [BeanMPX implementation](https://github.com/fiztech-code/BeanMPX)
 - [SAE BEAN overview](https://saemobilus.sae.org/papers/body-electronics-area-network-bean-970297)
