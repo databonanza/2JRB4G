@@ -25,6 +25,8 @@ Factory wiring and standalone ECU integration notes for the first-generation Lex
 
 The A/C amplifier controls cabin climate. The engine ECU participates in compressor permission through ACMG and handles engine load response. Preserve pressure and compressor-lock protection.
 
+[A650E controller development roadmap](docs/a650e-controller-development.md) covers hardware, harness wiring, firmware, factory characterization and validation.
+
 ## A650E transmission pins
 
 Factory engine ECU terminals for automatic vehicles. The later column follows the **2002 EWD451U**. Verify 2003–2005 against the exact year and ECU. Paired pins are listed in + / − order.

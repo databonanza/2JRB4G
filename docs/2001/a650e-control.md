@@ -59,3 +59,5 @@ Log selector, speeds, temperature, commanded gear, actual ratio, converter slip 
 - [Example A650E aftermarket controller wiring](https://maxxecu.se/webhelp/wirings-auto_transmission-toyota_a650e.html)
 
 [Factory A650E operation chart](https://lexus.solar3.eu/rm/rm870e/m_at_0002.pdf)
+
+[Custom controller development roadmap](../a650e-controller-development.md)
