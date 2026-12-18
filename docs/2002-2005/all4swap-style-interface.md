@@ -25,3 +25,13 @@ Start in listen-only mode, bench-test each signal, then validate in the car with
 - [BeanMPX research implementation](https://github.com/fiztech-code/BeanMPX)
 - [Pro128 specifications](https://proefi.com/product/pro128-ecu/)
 
+## Offline source copies
+
+- [all4swap-can-mpx.png](../../references/archives/all4swap-can-mpx.png) — archived.
+- [all4swap-manuals.html](../../references/archives/all4swap-manuals.html) — archived.
+- [all4swap-is300.html](../../references/archives/all4swap-is300.html) — archived.
+- [beanmpx-master.zip](../../references/archives/beanmpx-master.zip) — archived.
+- [proefi-pro128.html](../../references/archives/proefi-pro128.html) — archived.
+- [is300-2002-2005-ewd451u.pdf](../../references/archives/is300-2002-2005-ewd451u.pdf) — archived.
+
+[Complete source archive index](../../references/source-archive/README.md)

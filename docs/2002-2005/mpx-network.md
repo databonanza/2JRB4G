@@ -23,3 +23,9 @@ The body ECU handles locks, courtesy lighting and body inputs. The window master
 
 See PDF pages 12–15 for the multiplex/body section and 34–35 for the meter. These paths describe wiring, and do not identify every message or equipment variation.
 
+## Offline source copies
+
+- [is300-2004-ewd545u.pdf](../../references/archives/is300-2004-ewd545u.pdf) — archived.
+- [is300-2002-2005-ewd451u.pdf](../../references/archives/is300-2002-2005-ewd451u.pdf) — archived.
+
+[Complete source archive index](../../references/source-archive/README.md)

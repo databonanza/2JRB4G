@@ -61,3 +61,12 @@ Log selector, speeds, temperature, commanded gear, actual ratio, converter slip 
 [Factory A650E operation chart](https://lexus.solar3.eu/rm/rm870e/m_at_0002.pdf)
 
 [Custom controller development roadmap](../a650e-controller-development.md)
+
+## Offline source copies
+
+- [at-manuals-com-Manual-A650E-3586da26.pdf](../../references/source-archive/at-manuals-com-Manual-A650E-3586da26.pdf) — archived.
+- [is300-rm870e-a650e.pdf](../../references/source-archive/is300-rm870e-a650e.pdf) — related chapter.
+- [maxxecu-se-wirings-auto_transmission-toyota_a650e-010d72fe.html](../../references/source-archive/maxxecu-se-wirings-auto_transmission-toyota_a650e-010d72fe.html) — archived.
+- [proefi-pro128.html](../../references/archives/proefi-pro128.html) — archived.
+
+[Complete source archive index](../../references/source-archive/README.md)

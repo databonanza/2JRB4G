@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<title>ProEFI Install Guide by Josh S | toyota | supra-a80 | diys | DIY</title>
+
+<meta content="   ProEFI Install Guide&amp;nbsp;   Compliments of Josh S @ supraforums.com   7-21-2011  I have been working on this guide during the install of my ProEFI and now that I&amp;#39;ve confirmed that everything is working ok I&amp;#39;ve decided to post it here. " name="description"/>
+
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="TapoJsKTPnmxoQ4DQ3SOFi27znc9Yc9royUMHVHH" name="csrf_token"/>
+
+
+
+
+<meta content="https://www.diyauto.com/manufacturers/toyota/generations/supra-a80/diys/proefi-install-guide-by-josh-s" property="og:url"/>
+<meta content="article" property="og:type"/>
+<meta content="ProEFI Install Guide by Josh S | toyota | supra-a80 | diys | DIY" property="og:title"/>
+<meta content="   ProEFI Install Guide&amp;nbsp;   Compliments of Josh S @ supraforums.com   7-21-2011  I have been working on this guide during the install of my ProEFI and now that I&amp;#39;ve confirmed that everything is working ok I&amp;#39;ve decided to post it here. " property="og:description"/>
+<meta content="https://www.diyauto.com/uploads/articles/dscf8381-1464007801.jpg" property="og:image"/>
+
+
+<!-- Google Universal Analytics -->
+
+<!-- Google Tag Manager -->
+
+<!-- Hotjar Tracking Code for https://www.diyauto.com/ -->
+
+</head>
+<body><p>Offline snapshot. Source: https://www.diyauto.com/manufacturers/toyota/generations/supra-a80/diys/proefi-install-guide-by-josh-s | Captured UTC: 2026-12-18T18:52:07.524042+00:00</p>
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) -->
+<div class="site-wrapper" id="vue-app">
+
+<header class="site-header">
+<section class="announcement">
+<div class="container">
+<div class="fr-view announcement-content">
+<p>Join the Community! <a href="https://diyauto.com/register" rel="noopener noreferrer" target="_blank"><u>Register Here</u></a></p>
+</div>
+<i class="fa fa-times" data-announcement="5" id="js-announcement-dismiss"></i>
+</div>
+</section>
+<div id="mobile-sticky-header-waypoint"></div>
+<div class="mast">
+<div class="container">
+<div class="brand">
+<a href="https://www.diyauto.com/" rel="home" title="Return Home">
+<p class="site-title"><span>The Ultimate Gearhead Encyclopedia <sup>®</sup></span></p></a>
+</div>
+<nav class="main-navigation" role="navigation">
+<div class="container">
+<div class="main-nav-buttons">
+<div class="nav-search">
+<button aria-label="Toggle search bar" class="search-button">
+<i class="fa fa-search center"></i>
+</button>
+</div>
+<a class="navigation-menu-button" href="javascript:void(0)" id="js-mobile-menu">MENU</a>
+<!-- Sign in icon -->
+<a aria-label="Visit the Login Page" href="https://www.diyauto.com/login?url=https://www.diyauto.com/manufacturers/toyota/generations/supra-a80/diys/proefi-install-guide-by-josh-s"><span class="nav-login-button mobile"><i class="fas fa-sign-in-alt"></i></span></a>
+</div>
+<div class="menu">
+<ul class="navigation-menu" id="js-main-navigation">
+<li class="nav-link more choose-your-vehicle">
+<a href="https://www.diyauto.com/choose-your-vehicle">Choose Your Vehicle</a>
+<div class="choose-your-vehicle-wrap">
+<div class="choose-your-vehicle-bg">
+<ul class="submenu">
+<li>
+<a href="https://www.diyauto.com/manufacturers/acura" title="Acura">Acura</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/alfa-romeo" title="Alfa Romeo">Alfa Romeo</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/amc" title="AMC">AMC</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/audi" title="Audi">Audi</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/bmw" title="BMW">BMW</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/buick" title="Buick">Buick</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/cadillac" title="Cadillac">Cadillac</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/chevy" title="Chevrolet">Chevrolet</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/chrysler" title="Chrysler">Chrysler</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/dodge" title="Dodge">Dodge</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/ferrari" title="Ferrari">Ferrari</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/fiat" title="Fiat">Fiat</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/ford" title="Ford">Ford</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/gmc" title="GMC">GMC</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/honda" title="Honda">Honda</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/hummer" title="Hummer">Hummer</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/hyundai" title="Hyundai">Hyundai</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/infiniti" title="Infiniti">Infiniti</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/jaguar" title="Jaguar">Jaguar</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/jeep" title="Jeep">Jeep</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/lamborghini" title="Lamborghini">Lamborghini</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/land-rover" title="Land Rover">Land Rover</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/lexus" title="Lexus">Lexus</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/lincoln" title="Lincoln">Lincoln</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/lotus" title="Lotus">Lotus</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/mazda" title="Mazda">Mazda</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/mercedes" title="Mercedes">Mercedes</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/mercury" title="Mercury">Mercury</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/mg" title="MG">MG</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/mini" title="Mini">Mini</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/mitsubishi" title="Mitsubishi">Mitsubishi</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/morris" title="Morris">Morris</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/nissan" title="Nissan">Nissan</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/oldsmobile" title="Oldsmobile">Oldsmobile</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/peugeot" title="Peugeot">Peugeot</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/plymouth" title="Plymouth">Plymouth</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/pontiac" title="Pontiac">Pontiac</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/porsche" title="Porsche">Porsche</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/saab" title="Saab">Saab</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/scion" title="Scion">Scion</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/subaru" title="Subaru">Subaru</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/tesla" title="Tesla">Tesla</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/toyota" title="Toyota">Toyota</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/triumph" title="Triumph">Triumph</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/volkswagen" title="Volkswagen">Volkswagen</a>
+</li>
+<li>
+<a href="https://www.diyauto.com/manufacturers/volvo" title="Volvo">Volvo</a>
+</li>
+</ul>
+</div>
+</div>
+</li>
+<li class="nav-link more mobile-only">
+<a href="javascript:void(0)">Browse</a>
+<ul class="submenu">
+<li class="nav-link"><a href="https://www.diyauto.com/builds"><strong>Builds</strong></a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/articles">Articles</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/diys">DIYs</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/reviews">Reviews</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/posts">Posts</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/rides">Rides</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/general">General</a></li>
+</ul>
+</li>
+<li class="nav-link more mobile-only">
+<a href="javascript:void(0)">More</a>
+<ul class="submenu">
+<li class="nav-link"><a href="https://www.diyauto.com/about">About</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/help">Help</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/contact-us">Contact Us</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/report-content">Report Content</a></li>
+<li class="nav-link mobile-only"><a href="https://www.diyauto.com/terms-and-conditions" title="Terms and Conditions">Terms and Conditions</a></li>
+<li class="nav-link mobile-only"><a href="https://www.diyauto.com/become-a-sponsor" title="Become A Sponsor">Become A Sponsor</a></li>
+</ul>
+</li>
+<li class="nav-link mobile-only"><a href="https://www.diyauto.com/login?url=https://www.diyauto.com/manufacturers/toyota/generations/supra-a80/diys/proefi-install-guide-by-josh-s">Log In</a>
+</li>
+<li class="nav-link mobile-only"><a href="https://www.diyauto.com/register">Register</a></li>
+<li class="nav-link nav-search" id="js-nav-search">
+<button class="search-button" id="js-nav-search-toggle">
+<i class="fa fa-search center"></i>
+</button>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div>
+<nav class="sub-navigation" role="navigation">
+<div class="container">
+<a class="sub-nav-logo" href="https://www.diyauto.com/"></a>
+<div class="menu">
+<ul>
+<li class="nav-link more nav-button"><a href="javascript:void(0)">Threads</a>
+<ul class="submenu">
+<li class="nav-link"><a href="https://www.diyauto.com/builds">Builds</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/articles">Articles</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/reviews">Reviews</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/posts">Posts</a></li>
+</ul>
+</li>
+<li class="nav-link nav-button"><a href="https://www.diyauto.com/diys">DIYs</a></li>
+<li class="nav-link nav-button"><a href="https://www.diyauto.com/rides">Rides</a></li>
+<li class="nav-link nav-button"><a href="https://www.diyauto.com/general">General</a></li>
+<li class="nav-link nav-button"><a href="https://www.diyauto.com/feed">Feed</a></li>
+<li class="nav-link nav-button nav-button-log-in"><a href="https://www.diyauto.com/login?url=https://www.diyauto.com/manufacturers/toyota/generations/supra-a80/diys/proefi-install-guide-by-josh-s">Log
+                                In</a></li>
+<li class="nav-link nav-button nav-button-register"><a href="https://www.diyauto.com/register">Register</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</header>
+<main class="content">
+<header class="entry-header">
+<div class="container">
+<div class="header-text">
+<h1>ProEFI Install Guide by Josh S</h1>
+</div>
+<div class="header-actions">
+</div>
+</div>
+</header>
+<section class="entry-content">
+<div class="container">
+<ol class="breadcrumbs">
+<li><a href="https://www.diyauto.com">Home</a></li>
+<li><a href="https://www.diyauto.com/manufacturers/toyota">Toyota</a></li>
+<li><a href="https://www.diyauto.com/manufacturers/toyota/generations/supra-a80">Supra - A80</a></li>
+<li>DIYs</li>
+<li>ProEFI Install Guide by Josh S</li>
+</ol>
+<div class="share-actions">
+<div class="report-content">
+<a href="https://www.diyauto.com/report-content?url=https://www.diyauto.com/manufacturers/toyota/generations/supra-a80/diys/proefi-install-guide-by-josh-s">Report This</a>
+</div>
+</div>
+<a href="https://www.diyauto.com/users/diyauto">By diyauto</a>
+<br/>
+<div class="rating">
+<div class="stars" data-percent="80" id="rating-logged-out"></div><span class="rating_count" data-ng-if="ride.ratings_count">( 3 )</span>
+</div>
+<div class="modal" id="rating-log-in-modal">
+<div class="modal-fade-screen">
+<div class="modal-inner">
+<p class="modal-intro">
+                You must be logged in to rate content!
+            </p>
+<div class="modal-content">
+<div class="modal-buttons">
+<a class="button" href="https://www.diyauto.com/login?url=https://www.diyauto.com/manufacturers/toyota/generations/supra-a80/diys/proefi-install-guide-by-josh-s">Login</a>
+<a class="button" href="https://www.diyauto.com/register">Register</a>
+<div class="modal-close" id="rating-log-in-modal-close"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fr-view">
+<p class="article-reading-time">15 minute read</p>
+<p><a href="https://www.diyauto.com/diys"><img class="fr-fic fr-dib" src="assets/ca8e3132e6aa686624fd13cee70513eb1408a5fc59c882cc075ce1e527966c67.png"/></a></p><p>ProEFI Install Guide </p><p><br/></p><p>Compliments of Josh S @ supraforums.com</p><p><br/></p><p><strong>7-21-2011</strong></p><p>I have been working on this guide during the install of my ProEFI and now that I've confirmed that everything is working ok I've decided to post it here. DaveT has posted a great install guide over in the SP section. We did a few things a bit differently so I figured I might as well put mine out there as well in case it helps someone.<br/><br/>----------------------------------------------<br/><br/><br/>The following guide is how I connected my ProEFI 128 system into my 1995 6-Speed. I cannot confirm that the wire colors and connectors are the same for obd2 Supras.<br/><br/>Installation tips:<br/>I perfer to solder and heat shrink all connections<br/>The pins for additional wires to the ProEFI harness can be crimped with pliers and then soldered<br/>Instructions for connecting the iBoost knob, CAN display cable, and wideband sensor are included with the ProEFI so I did not cover them here.<br/><br/><br/>Items that can be removed:<br/><br/>Here is a list of some of the items that can be safely removed when the ProEFI is installed with a single turbo and upgraded fuel system.<br/>All of the VSV’s that controlled the stock turbo system<br/>The pressure tank and its VSV<br/>The EGR vsv (if you have also removed the EGR system and have block off plates)<br/>The stock FPR and FPR VSV<br/>The TRAC ECU<br/>The fuel pump ECU<br/>The stock turbo pressure sensor<br/><br/><br/><strong>Traction control:</strong><br/><br/>For the traction control connections to the wheel speed sensrs must be made.<br/><br/>Driven Wheel Speed Input (J1 A01)<br/>Non-Driven Wheel Speed Input (J1 A12)<br/>Wheel Speed Return (J1 A32)<br/><br/>The wheel speed sensor wires can be accessed at the ABS ECU which is behind the radio. After removing the dash panels and radio, locate the ABS ECU.<br/><br/><img alt="Toyota Supra A80 dash removed locating ABS ECU" border="0" class="fr-dib" src="assets/00db66693e71de0cf4942a176e81a89fe0c245348ddbf50c623cc409eea92740.jpg"/><br/><br/>You need to get to the two left plugs shown unplugged here:<br/><br/><img alt="ABS ECU location" border="0" class="fr-dib" src="assets/e97552f5e46bf93b7e10f03fbddb3a0476e1f519b40b18c52dc043cf2437ebd7.jpg"/><br/><br/>Unplug all three connectors and pull back the carpet on the drivers side to allow you to pull the harness out the side of the center console. You need to make connections to the White wire (Front LH sensor wire Pin 5) on the large connector and the purple wire (Rear LH sensor wire Pin 9) on the smaller connector and the light green wire (Return pin 1) smaller connector.<br/><br/><img alt="Toyota Supra A80 wire plugs in the ABS ECU " border="0" class="fr-dib" src="assets/03f4332db738c8ee89f7830bcff42ee169b4de6c51ac48f2720e13cb2433d98f.jpg"/><br/><br/>reconnect the three connectors to the ABS ECU and run the two tapped wires to the ProEFI harness.<br/><br/>Connect the shield ground to a good ground near the ABS ECU. You can see I connected the shield to the bolt on the left in this picture.<br/><br/><img alt="ABS ECU plugged in with wires tapped into ports" border="0" class="fr-dib" src="assets/4be31b6b8b54c6e8dd5b0e67bc79f8904e168835416549688d0437d5a990604c.jpg"/><br/><br/>Connect the wire connected to the white wire to (J1 A12), the wire connected to the purple wire to (J1 A01). Splice the wire connected to the light green wire (return) to (J1 A32). Note that for some reason my harness came with these two line already connected to the ECU harness as if I had an automatic transmission. Just remove the wires from the ProEFI connector and insert the two wires from the speed sensors.<br/><br/><img alt="Wires inserted into speed sensor plug" border="0" class="fr-dib" src="assets/a154acc00abfc6da45801cc1e98ac70628f5e820f3d34f5c0d88d9cc51145949.jpg"/><br/><br/>Trac Switch Input (J1 C11)<br/>Trac Active Light Output (J2 B21)<br/>Trac Enabled Output (J2 B02)<br/><br/>The TRAC Switch, the “TRAC OFF” light, and the “TRAC” light, and can all be wired to the connector that went to the stock TRAC ecu right next to the main ECU. There is a 26-pin connector here. Connect (J1 C11) to the light green wire, pin 5. Connect (J2 B21) to the White wire pin 24. Connect (J2 B02) to the light green/red stripe wire, pin 23.<br/><br/>Below is the connector from the TRAC ECU.</p><p><br/><img alt="TRAC ecu plug" border="0" class="fr-dib" src="assets/40afdcee07509153479797749808fd0bad5623565359d8d64b5dbb22a56c3653.jpg"/><br/><br/>Here are the three wires I connected to:</p><p><br/><img alt="connected wires from harness" border="0" class="fr-dib" src="assets/5bf129953f4d2881b410e91b57b7409c22b4d5b5fdf763cf6dcf2a3731d8c855.jpg"/><br/><br/>Note, you must also cut the light green/red wire at the ABS/TRAC relay box on the passenger side of the engine bay. I do not have a picture of this. If this wire is not cut, the "TRAC OFF" light will be forced on all the time.</p><p><br/></p><p><strong>MAP sensor:</strong><br/><br/>Install the pressure sensor into the intake manifold where the stock filter nipple was installed:</p><p><br/><img alt="Pressure sensor mounted on intake manifold of Toyota Supra" border="0" class="fr-dib" src="assets/ff5a11df3732183b9a49607b58bd986f0b7acd1ea750ffb6c0ed661e7848b1ce.jpg"/><br/><br/>Note you may have to run a 1/8" NPT tap into the intake manifold as I believe the stock threads are slightly different. Also use some teflon tape or thread sealer on these threads.<br/><br/>The pressure sensor has three wires to connect:<br/><br/>Red = 5V reference<br/>Black = Ground<br/>White = Signal<br/><br/>The ProEFI harness connects (J1 A29) to ECU pin B62 which goes to the stock pressure sensor connector. Locate the stock turbo pressure sensor connector:</p><p><br/><img alt="Toyota Supra A80 turbo pressure sensor plug" border="0" class="fr-dib" src="assets/27c7cbace040823ac06682c154aff5a290f6f8402d4c1cef25b82360fa0bd9d1.jpg"/><br/><br/>Make the following connections:<br/><br/>Red to Blue/Red stripe<br/>Black to Brown/Black stripe<br/>White to Black/Yellow stripe<br/><br/><img alt="connections into wiring harness" border="0" class="fr-dib" src="assets/ffae6dbaa52ba87743a10400cacbbbec9f0da2745c8cc7cd9c6f6992ab8e38e6.jpg"/><br/><br/><br/><strong>Fuel Pressure Sensor:</strong><br/><br/>I installed the Fuel Pressure sensor directly to the unused port on the FPR using a MagnaFuel -6AN to 1/8NPT adapter (Part number MP-3071).  </p><p><br/><img alt="Fuel pressure sensor with adapter fitting" border="0" class="fr-dib" src="assets/a57aa961654d73e90f66c85635d4c1be4b131f9a9070c6b70563aa301b02478d.jpg"/><br/><br/>Use thread sealer on the NPT threads of the pressure sensor.<br/><br/>FPR Installed to extra side port of FPR here:</p><p><br/><img alt="Fuel pressure regulator installed in engine bay" border="0" class="fr-dib" src="assets/7eacc4bee1e46aaa3f7818ddad5346ec0dd7e37a73735b2585419cba0bcabc3b.jpg"/><br/><br/>The pressure sensor has three wires to connect:<br/><br/>Red = 5V reference<br/>Black = Ground<br/>White = Signal<br/><br/>I decided to re-purpose the stock secondary trac throttle position sensor harness for the fuel pressure sensor.<br/><br/>Picture of connector:</p><p><br/><img alt="stock throttle position sensor plug" border="0" class="fr-dib" src="assets/e10b8ad191192eef7b3a51ff496bc3e5ccdc2a07559f780bdc40a09303e31dc5.jpg"/><br/><br/><br/>Make the following connections:<br/><br/>Red to Blue/Red stripe<br/>Black to Brown/Black stripe<br/>White to Yellow/Blue stripe<br/><br/><img alt="connections from repurposed plug for fuel pressure sensor [image unavailable]" border="0" class="fr-dib"/><br/><br/>The Yellow/Blue stripe wire connects to ECU terminal B42. At the ProEFI harness connect the wire from ECU B42 to ProEFI pin (J1 A30), by crimping a pin to the ECU lead and inserting it into the ProEFI connector housing.<br/><br/>Picture of pin crimped and soldered to the B42 wire:</p><p><br/><img alt="Picture of pin crimped and soldered to the B42 wire" border="0" class="fr-dib" src="assets/b695887b7e1f05e5d84e32ad53ff48a12bfad15a773f8f7331c4ba486fcf16f1.jpg"/><br/><br/><br/><strong>IAT Sensor:</strong><br/><br/>I installed the IAT sensor low on the IC pipe that goes to the throttle body.<br/><br/>The ProEFI harness connects (J1 C12) to ECU pin B45 which goes to the stock MAF plug. Conect the IAT sensor to the Pink/Blue stripe (signal) and the Brown/Black stripe (ground).<br/><br/>Below is a picture of the two IAT wires from the MAF connector that have been re-routed to the throttle body side:</p><p><br/><img alt=" two IAT wires from the MAF connector that have been re-routed to the throttle body side Toyota Supra" border="0" class="fr-dib" src="assets/cfab31d446f9496a0f0a41c2400dcfb8c2335a0ea355848654d048122e4aed8e.jpg"/><br/><br/>Here is where I mounted my IAT sensor. It is a NPT thread:</p><p><br/><img alt="IAT sensor location" border="0" class="fr-dib" src="assets/651188fa697e3261822b96e5976f0c994a12b281d3ab3f73f6c707d5538cfaa8.jpg"/><br/><br/>Note that the pins for the IAT sensor are inserted into the front of the supplied connector. This means you must pass the wires through the connector before crimping/soldering the terminals on:</p><p><br/><img alt="Wires through the IAT sensor and crimped after" border="0" class="fr-dib" src="assets/b99c2c3e68b8d65d61b713ef8e3c8e21015605911d61906c20f5b90fad1b6530.jpg"/><br/></p><p><strong>Boost Control Solenoid:</strong><br/><br/>The ProEFI harness connects (J2 B18) to ECU pin B60 which goes to the stock wastegate VSV. The wires are Black/Red stripe (power) and Blue/White stripe. It does not matter which wire goes to which side of the solenoid.<br/><br/>These wires exit at the front of the spark-plug cover (near the water neck).<br/><br/>Picture of wires:</p><p><br/><img alt="wires blue and red" border="0" class="fr-dib" src="assets/d97e5b676659f519f2bb11a04fb2dd6cb4bc9bd3b4f4a0b168c5d4bc78f1b3e1.jpg"/><br/><br/>First you need to crimp the contacts onto wires to mate with the connector that comes on the solenoid. Put the green rubber boots on and crimp then solder the contacts as pictured:</p><p><br/><img alt="wire with green boot and crimped connecter end" border="0" class="fr-dib" src="assets/8925e8cf49b5a42a12adda5968e1136067e3ac523b6b01674291f4407feff5f6.jpg"/><br/><br/>Insert the pins and close the connector cover:</p><p><br/><img alt="wire pins inserted and boots inserted into connector " border="0" class="fr-dib" src="assets/817b896110f44140bead98d8151740c093fb2bc9ad146be99fedf13395cd689e.jpg"/><br/><br/>Solder this cable to the stock wires. I routed the cable under the spark plug cover to the rear of the valve cover and out along the firewall:</p><p><br/><img alt="wires routed in engine bay" border="0" class="fr-dib" src="assets/c0565be7d07f45a2a1fab528c85f7ba580a05b89d11c6abdababb6b86a988a7a.jpg"/><br/><br/>Here is where I mounted the solenoid:</p><p><br/><img alt="solenoid mount location" border="0" class="fr-dib" src="assets/9b57defe42f9cf56b17547e8349f811e6e9e10224e4d0cf543af416c6f5d5fdd.jpg"/><br/><br/><strong>Fuel Pumps:</strong><br/><br/>I decided to wire the relay’s directly to the ProEFI individually, as this allows for staging of the fuel pumps so that only one pump will run at cruise and light load and the 2nd will come on at higher load where it is needed.<br/><br/>At the connector for the stock fuel pump ECU, connect the purple/white stripe to one relay coil and the green to the other relay coil. The opposite sides of the relay coil should both be connected to the switched 12V feed which is the blue/orange stripe wire.<br/><br/>At the ProEFI harness move the pin from (J2 B07) to (J2 B17). This will connect the ProEfi outputs LS05 and LS07 to the two wires we tapped into at the fuel pump ecu. Note that these are low side outputs, meaning they connect to ground to turn on.<br/><br/>The green wire is ECU pin A21, and the purple/white stripe is ECU pin A22.<br/><br/>(Again my harness had a wire already in the (J2 B17) terminal which is used for an auto transmission, for a 6-speed just remove this pin)</p><p><br/></p><p><strong>Methanol Injection</strong><br/><br/>After a lot of research and thinking about my methanol injection system I decided to purchase an AEM injection monitor gauge to use in conjunction with the ProEFI as a failsafe measure.<br/><br/>I am using the ProEFI to progressively control my meth pump and adjust the fuel trims and the AEM monitor will provide feedback should anything go wrong. The AEM monitor has a flow meter that is installed before the meth nozzle. Once it is all installed you can connect the gauge via USB and run a baseline injection flow rate vs. duty cycle curve. You then set high and low limits around this baseline.<br/><br/>For example a clogged nozzle will show up as low flow and trip a fault, likewise a high flow (popped off hose) will trigger a high flow fault. I connected it so that a fault will automatically change my iBoost setting to 1 (base boost) and tell the ProEFI to turn off the meth injection thus removing the meth fuel trims. The system is wired is such a way that anytime the ProEFI is calling for meth (pulsing the output to my solid state relay) the AEM monitor will see it and check for the correct amount of flow. This is true even if the fuse, relay, or pump goes bad.<br/><br/>My connection schematic is below:<br/><br/><img alt="Meth injection connection schematic  " border="0" class="fr-dib" src="assets/423e0a15fcdbae80ef697aa615655fae5d3e0eb692c9850dac5f0e108583887a.jpg"/><br/><br/>Now on to the install of the gauge itself. I decided to install it to the left of the steering wheel where the dimmer controls are. I realize that this is not a great location for visibility, but the whole point of how I've designed the system is that it will work automatically so I don't need to monitor the gauge. The whole gauge and needle also blink on a fault so it is easy to see that. I don't like A-pillar gauges and didn't want to cut any of the bracing behind the gauge panels so this was the best location for me.<br/><br/>I drilled a 2" hole with a hole saw:</p><p><br/><img alt="gauge location with hole drilled in dash left of steering wheel" border="0" class="fr-dib" src="assets/9eed16475d0d90e1ae0c364e976886c0aaf1f9972e4482ad76fa4164262ef61b.jpg"/><br/><br/>After a couple passes around the hole with a sanding wheel on a dremmel the gauge fit right in:</p><p><br/><img alt="gauge installed in interior trim piece" border="0" class="fr-dib" src="assets/7a082b8da788b446b0cb1e857ce0ba0b9d9da2f8e5585177a4b617d0ed2f6edc.jpg"/><br/><br/>I relocated the dimmer to below the dash here.</p><p><br/><img alt="dimmer location on bottom of dash" border="0" class="fr-dib" src="assets/96451369c393377dc89cfab893205fc8d0d385398781f5581ac6247cd690a1c4.jpg"/><br/><br/>I added the recommended AEM filter to the line going from my tank to the pump:</p><p><br/><img alt="AEM filter location" border="0" class="fr-dib" src="assets/2f46e7786f18b326d0393c2f0af44d89310d1ec14f318eba1ee4e358851c3bc5.jpg"/><br/><br/>Installed the flow meter right before the nozzle:</p><p><br/><img alt="flow meter installed before spray nozzle" border="0" class="fr-dib" src="assets/23e170aa6ac7fd346e41520ed81f71f3000f01a33c28e1407744eb8ca3b2e1ff.jpg"/><br/><br/>Ran the line from the flow meter inside the fender and inside the car to the gauge:</p><p><br/><img alt="flow meter line ran through fender into car interior for gauge" border="0" class="fr-dib" src="assets/6501b2ee218dc953f8edafb87569fe1db2f02346c195406c0a79683178885151.jpg"/><br/><br/>Here is all the wiring ready for the gauge to be installed:</p><p><br/><img alt="line for meter inside interior to connect with gauge" border="0" class="fr-dib" src="assets/8b898f9e6c328b13b5d3214e7580ae679fb9f59328338dcc8507fd2b0d07012b.jpg"/><br/><br/>For the toggle switch that I can use to turn the meth on/off I found a project box I had laying around and mounted the switch to that which I then placed in the glove box. I left some room so I can add additional switches as needed (anti-lag control is one I may add)</p><p><br/><img alt="Meth injection switch box located in glove box of Toyota Supra" border="0" class="fr-dib" src="assets/c575787695367b1c5fcb5b4c9a1319137fe13e62e065a4a0fe3405e297769a1e.jpg"/><br/><br/>Here is the gauge installed and powered up:</p><p><br/><img alt="Testing gauge of Meth injection" border="0" class="fr-dib" src="assets/ed2338500a6bd6683dc86d93eccaf504b94c80c95e4ee5e36127582911faa80b.jpg"/><br/></p><p><strong>Flex Fuel Sensor</strong><br/><br/>For the Flex fuel sensor I bought a GM 13577394 sensor. This is the new flow-through design sensor.<br/><br/>For the harness I bought the following from Mouser Electronics and made it myself (I found this info elsewhere on the forums):<br/><br/>Delphi GT 150 series connector QTY:1, part # 13519047 (you have to remove two tabs from the sensor side to fit this connector).<br/><br/>Delphi GT 150 series Terminals QTY:3, Gold part# 15326427<br/><br/>Delphi Loose Cable Seal QTY:3, part# 15366021<br/><br/>For wiring I re-purposed the stock main o2 sensor wires. These run across the front of the valve covers. I re-routed these to the driver side and spliced in there.<br/><br/>There are four wires that went to the stock o2 sensor.<br/><br/>White (shielded) - Unused<br/>Black-Red = Switched 12V, connect this to the +12V terminal of the sensor<br/>Brown = Ground, connect this to the ground of the sensor<br/>Black-Blue = Signal, connect this to the signal terminal of the sensor<br/><br/>The Black-Blue wire goes to the stock ECU terminal position B71. This should be connected to the ProEFI J1 A09. I just crimped a pin on this lead and plugged it into the ProEFI. Note that this is Digital Input 4 when setting up the Flex fuel input settings in the ProEFI.<br/><br/>I mounted the flex fuel sensor under the intake manifold and plumbed it into the return line from the FPR to the stock return hardline.</p><p><br/></p><p><strong>12-28-2012</strong></p><p>Here is the best I can do since I don't have a '97.<br/><br/>From mwsupra's post above<br/>"For those with a 97+ doing a trac install the trac slip, trac off, and trac request wires can be found on an 8 pin connector(t16) by the trac ecu. ObdII cars do not have the 26 pin t9 connector. However the wire colors are the same as posted above."<br/><br/>That means that the Connect the trac_slip, trac_off and trac_request wires to the 8pin connector (t16) by the trac ECU. (J1 C11) to the light green wire. Connect (J2 B21) to the White wire. Connect (J2 B02) to the light green/red stripe wire.<br/><br/>As for the wheel speed sensors and the return this post: <a href="http://www.supraforums.com/forum/showthread.php?641238-ProEFI-Install-Guide&amp;p=8437399&amp;viewfull=1#post8437399" target="_blank"></a><a href="http://www.supraforums.com/forum/sho...=1#post8437399">http://www.supraforums.com/forum/sho...=1#post8437399</a> has all the pin-outs and colors for the wheel speed sensors for the various year supras with and without traction control.</p><p><br/></p><p><a href="https://www.diyauto.com/builds"><img class="fr-fic fr-dib" src="assets/6bc72cd1a560b84244050d63d559e5784230b6a750c368bdb98cc7790f2d7836.png"/></a></p>
+</div>
+<div class="blue-panel">
+<strong>Read the Full Article:</strong>
+<a class="break-word" href="http://www.supraforums.com/forum/showthread.php?641238-ProEFI-Install-Guide" target="_blank">http://www.supraforums.com/forum/showthread.php?641238-ProEFI-Install-Guide</a>
+</div>
+<div class="clear" id="comments">
+<hr/>
+<h2>Comments</h2>
+</div>
+<div class="modal">
+<input class="modal-state" id="modal-rate-thread" type="checkbox"/>
+<div class="modal-fade-screen">
+<div class="modal-inner">
+<div class="modal-close"></div>
+<h4 class="modal-title">Enjoy This Thread?</h4>
+<div>
+<div class="rating">
+<span class="rate-this">Select a Rating: </span><br/>
+<div class="stars rate" data-percent="80"><a href="https://www.diyauto.com/diys/proefi-install-guide-by-josh-s/rate?rating=1" title="1 Star">★</a><a href="https://www.diyauto.com/diys/proefi-install-guide-by-josh-s/rate?rating=2" title="2 Stars">★</a><a href="https://www.diyauto.com/diys/proefi-install-guide-by-josh-s/rate?rating=3" title="3 Stars">★</a><a href="https://www.diyauto.com/diys/proefi-install-guide-by-josh-s/rate?rating=4" title="4 Stars">★</a><a href="https://www.diyauto.com/diys/proefi-install-guide-by-josh-s/rate?rating=5" title="5 Stars">★</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-left">
+<nav class="footer-navigation" role="navigation">
+<ul class="navigation-menu show" id="js-main-navigation">
+<li class="nav-link"><a href="https://www.diyauto.com/" rel="home" title="Return Home">Home</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/about" title="About DIYAuto">About</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/contact-us" title="Contact Us">Contact Us</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/feedback" title="Give us your feedback">Feedback</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/terms-and-conditions" title="Our Terms &amp; Conditions">Terms &amp; Conditions</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/builds" title="User submitted builds">Builds</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/articles" title="User submitted articles">Articles</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/diys" title="User submitted DIY articles">DIYs</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/posts" title="User submitted Posts">Posts</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/reviews" title="User submitted reviews">Reviews</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/rides" title="User submitted Rides">Rides</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/choose-your-vehicle" title="Choose your vehicle">Choose Your Vehicle</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/general" title="Vehicle not listed entries">General</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/feed" title="Most recent activity">Feed</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/help" title="Browse help documentation">Help</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/report-content" title="Report Content">Report Content</a></li>
+<li class="nav-link"><a href="https://www.diyauto.com/become-a-sponsor" title="Become A Sponsor">Become A Sponsor</a></li>
+</ul>
+</nav>
+</div>
+<div class="footer-right">
+<div class="social-media">
+<a class="facebook" href="https://www.facebook.com/DIYauto" target="_blank" title="Visit us on Facebook"><i class="fa fa-facebook"></i></a>
+<a class="instagram" href="https://www.instagram.com/diyauto/" target="_blank" title="Visit us on Instagram"><i class="fa fa-instagram"></i></a>
+<a class="youtube" href="https://www.youtube.com/channel/UC9g80TnS7dNlmZpzcx8Xncw" target="_blank" title="Visit us on YouTube"><i class="fa fa-youtube"></i></a>
+</div>
+</div>
+<div class="site-copyright">
+<p><a href="https://www.diyauto.com/terms-and-conditions" title="Contact Us">Copyright © 2026 DIY Auto, LLC. All Rights Reserved.</a></p>
+</div>
+</div>
+<div class="hide-comment-container-footer-fix">
+<!-- This div is used to overlap the div used to hide the floating comment box div when it covers the footer-->
+</div>
+</footer>
+<modals-container></modals-container>
+<!-- prevent console errrors from digital throttle if page has no ads -->
+<div id="dt_14031506"></div>
+</div>
+<div class="modal">
+<input class="modal-state" id="modal-mailing-list" type="checkbox"/>
+<div class="modal-fade-screen">
+<div class="modal-inner">
+<div class="modal-close"></div>
+<h3 class="modal-title"><small>Sign up and be part of</small><br/>The Ultimate Gearhead<br/>Encyclopedia<sup>®</sup></h3>
+<p>Join our mailing list to see the best<br/>
+<strong>Builds, DIYs, and Rides.</strong></p>
+<!-- Begin MailChimp Signup Form -->
+
+<div id="mc_embed_signup">
+
+</div>
+<!--End mc_embed_signup-->
+<section class="join-community">
+<div class="container">
+<div class="inner">
+<div class="h2">Join the Community Today!</div>
+<a class="button" href="https://www.diyauto.com/register">Register Here <i class="fa fa-caret-right"></i></a>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+
+
+
+
+<!-- Google Ads script -->
+
+</body>
+</html>

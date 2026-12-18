@@ -67,3 +67,12 @@ The [gateway design](mpx-can-gateway.md) describes the translation approach. A K
 - [2001 factory wiring diagram](../../references/2001_IS300_Wiring_Diagram.pdf)
 - [Pro128 specifications](https://proefi.com/product/pro128-ecu/)
 - [Toyota multiplex topology training](https://static.nhtsa.gov/odi/inv/2021/INRD-PE21005-17299.pdf)
+
+## Offline source copies
+
+- [all4swap-u707.png](../../references/archives/all4swap-u707.png) — archived.
+- [beanmpx-master.zip](../../references/archives/beanmpx-master.zip) — archived.
+- [proefi-pro128.html](../../references/archives/proefi-pro128.html) — archived.
+- [static-nhtsa-gov-INRD-PE21005-17299-a5984e5a.pdf](../../references/source-archive/static-nhtsa-gov-INRD-PE21005-17299-a5984e5a.pdf) — archived.
+
+[Complete source archive index](../../references/source-archive/README.md)

@@ -36,3 +36,6 @@ This inventory describes diagram-connected modules and their local functions. It
 
 Capture each segment with the original system intact. Record ignition state, door/lock changes, window commands, HVAC settings, engine speed and coolant temperature. Separate hardwired signals from decoded messages. Log actual ECU responses and failure behavior before replacing any module.
 
+## Offline source copies
+
+[Complete source archive index](../../references/source-archive/README.md)

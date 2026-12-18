@@ -54,3 +54,13 @@ Bench-test with original modules and current-limited power. First compare passiv
 - [BeanMPX implementation](https://github.com/fiztech-code/BeanMPX)
 - [SAE BEAN overview](https://saemobilus.sae.org/papers/body-electronics-area-network-bean-970297)
 
+## Offline source copies
+
+- [all4swap-u707.png](../../references/archives/all4swap-u707.png) — archived.
+- [beanmpx-master.zip](../../references/archives/beanmpx-master.zip) — archived.
+- [toyota-mpx-codes.md](../../references/source-archive/toyota-mpx-codes.md) — archived.
+- [proefi-pro128.html](../../references/archives/proefi-pro128.html) — archived.
+- [saemobilus-sae-org-body-electronics-area-network-bean-970297-369d3e84.html](../../references/source-archive/saemobilus-sae-org-body-electronics-area-network-bean-970297-369d3e84.html) — archived.
+- [www-ddzheng-cc-677dc7dc.html](../../references/source-archive/www-ddzheng-cc-677dc7dc.html) — archived.
+
+[Complete source archive index](../../references/source-archive/README.md)

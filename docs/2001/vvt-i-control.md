@@ -29,3 +29,10 @@ Configure the trigger pattern and mechanical base phase first. Calibrate measure
 - [EWD413U](../../references/2001_IS300_Wiring_Diagram.pdf)
 - [Toyota 2JZ-GE engine control new car features](https://jzgte.com/tech/jce10/New%20Features%20-%20Engine%20Control%20System.pdf)
 - [Pro128 specifications](https://proefi.com/product/pro128-ecu/)
+
+## Offline source copies
+
+- [jzgte-com-New-Features---Engine-Control-System-56a7012b.pdf](../../references/source-archive/jzgte-com-New-Features---Engine-Control-System-56a7012b.pdf) — archived.
+- [proefi-pro128.html](../../references/archives/proefi-pro128.html) — archived.
+
+[Complete source archive index](../../references/source-archive/README.md)

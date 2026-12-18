@@ -17,3 +17,7 @@ Capture stock messages and hardwired signals during controlled changes. Decode t
 Start in passive logging mode. Bench-test the gateway and one display function at a time. Verify fault reporting, stale-data behavior, sleep current and HVAC protection. Preserve factory ABS, body and security modules. See the [interface plan](all4swap-style-interface.md) and [ECU replacement checklist](stock-ecu-replacement.md).
 
 Complete factory feature parity remains unverified. Transmission, cruise, electronic throttle and diagnostics require separate validation.
+
+## Offline source copies
+
+[Complete source archive index](../../references/source-archive/README.md)

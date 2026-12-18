@@ -67,6 +67,11 @@ Pickup pairs show positive / negative. Verify connector orientation, equipment a
 - [2001 EWD413U](references/2001_IS300_Wiring_Diagram.pdf)
 - [2002 EWD451U](references/archives/is300-2002-2005-ewd451u.pdf)
 - [2004 EWD545U](references/archives/is300-2004-ewd545u.pdf)
-- [Offline reference index](references/archives/README.md)
+- [Complete source archive](references/source-archive/README.md)
+- [Earlier reference index](references/archives/README.md)
 
 These are engineering notes. Gateway firmware, controller compatibility and full factory feature retention remain unvalidated. Confirm electrical levels and safety interlocks before connecting equipment.
+
+## Offline source copies
+
+[Complete source archive index](references/source-archive/README.md)

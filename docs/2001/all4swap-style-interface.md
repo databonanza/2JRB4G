@@ -79,3 +79,14 @@ Test one display function at a time. Verify fuel level and warning states, tach 
 - [CANVerter / MPX Gate wiring manual](https://all4swap.com/images/man_en/c2e_mpx_altezza_110_en.png)
 - [2001 factory wiring diagram](../../references/2001_IS300_Wiring_Diagram.pdf)
 - [ProEFI Pro128 specifications](https://proefi.com/product/pro128-ecu/)
+
+## Offline source copies
+
+- [all4swap-can-mpx.png](../../references/archives/all4swap-can-mpx.png) — archived.
+- [all4swap-u707.png](../../references/archives/all4swap-u707.png) — archived.
+- [all4swap-manuals.html](../../references/archives/all4swap-manuals.html) — archived.
+- [all4swap-is300.html](../../references/archives/all4swap-is300.html) — archived.
+- [beanmpx-master.zip](../../references/archives/beanmpx-master.zip) — archived.
+- [proefi-pro128.html](../../references/archives/proefi-pro128.html) — archived.
+
+[Complete source archive index](../../references/source-archive/README.md)

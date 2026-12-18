@@ -14,3 +14,5 @@ Captured 2026-12-18. The [manifest](manifest.json) records source URLs and SHA-2
 | [2004 wiring diagram](is300-2004-ewd545u.pdf) | [EWD545U PDF](https://bee-mfg.com/wp-content/uploads/2023/01/IS300-wiring-diagrams-2004.pdf) |
 
 The [2001 EWD413U PDF](../2001_IS300_Wiring_Diagram.pdf) is stored separately. All third-party materials remain subject to their respective rights and licenses. Check source permissions before redistribution.
+
+[Complete source archive](../source-archive/README.md) covers sources across all guides.

@@ -6,3 +6,6 @@ Retain the body ECU, cluster, A/C, window controls, security modules and ABS har
 
 Capture a stock baseline, build a reversible harness and test on a bench first. Validate each function and failure mode. Complete feature parity remains unverified.
 
+## Offline source copies
+
+[Complete source archive index](../../references/source-archive/README.md)

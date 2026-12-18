@@ -41,3 +41,12 @@ Test A/C off/on, idle recovery, blower and temperature modes, defrost, compresso
 - [2002 factory HVAC description](https://charm.li/Lexus/2002/IS%20300%20L6-3.0L%20%282JZ-GE%29/Repair%20and%20Diagnosis/Heating%20and%20Air%20Conditioning/Description%20and%20Operation/)
 
 [Factory A/C diagnostic reference](https://lexus.solar3.eu/rm/rm870e/m_di_0629.pdf) · [Compressor lock diagnosis](https://charm.li/Lexus/2005/IS%20300%20L6-3.0L%20%282JZ-GE%29/Repair%20and%20Diagnosis/A%20L%20L%20%20Diagnostic%20Trouble%20Codes%20%28%20DTC%20%29/Testing%20and%20Inspection/B%20Code%20Charts/B1422/)
+
+## Offline source copies
+
+- [charm-li-Description-and-Operation-72ea2b91.html](../../references/source-archive/charm-li-Description-and-Operation-72ea2b91.html) — archived.
+- [charm-li-Compressor-Magnetic-Clutch-Circuit-9aab76d3.html](../../references/source-archive/charm-li-Compressor-Magnetic-Clutch-Circuit-9aab76d3.html) — archived.
+- [charm-li-B1422-365550e9.html](../../references/source-archive/charm-li-B1422-365550e9.html) — archived.
+- [is300-rm870e-air-conditioning.pdf](../../references/source-archive/is300-rm870e-air-conditioning.pdf) — related chapter.
+
+[Complete source archive index](../../references/source-archive/README.md)

@@ -1,1 +1,3 @@
 references/archives/*.html -text
+
+references/source-archive/** -text -whitespace

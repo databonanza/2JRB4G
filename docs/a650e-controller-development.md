@@ -120,3 +120,13 @@ Premature engagement, clutch tie-up, insufficient pressure or uncontrolled locku
 - [TI proportional-solenoid current sensing reference](https://www.ti.com/tool/TIDA-01506)
 - [Analog Devices solenoid current measurement](https://www.analog.com/en/resources/analog-dialogue/articles/current-measurement-in-solenoids.html)
 - [MaxxECU PRO A650E wiring example](https://maxxecu.se/webhelp/wirings-auto_transmission-toyota_a650e.html) — an existing implementation for comparison, with separate integration requirements.
+
+## Offline source copies
+
+- [is300-rm870e-a650e.pdf](../references/source-archive/is300-rm870e-a650e.pdf) — related chapter.
+- [maxxecu-se-wirings-auto_transmission-toyota_a650e-010d72fe.html](../references/source-archive/maxxecu-se-wirings-auto_transmission-toyota_a650e-010d72fe.html) — archived.
+- [proefi-pro128.html](../references/archives/proefi-pro128.html) — archived.
+- [solenoid-current-note.md](../references/source-archive/solenoid-current-note.md) — original unavailable.
+- [www-ti-com-TIDA-01506-54670cfd.html](../references/source-archive/www-ti-com-TIDA-01506-54670cfd.html) — archived.
+
+[Complete source archive index](../references/source-archive/README.md)

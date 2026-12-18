@@ -19,3 +19,8 @@ The [Supra guide](https://www.diyauto.com/manufacturers/toyota/generations/supra
 
 Log speeds with intervention disabled. Verify tire circumference, tooth count, low-speed signal quality and ABS diagnostics. Resolve stock TRAC interaction before enabling torque intervention. Have a qualified tuner validate the system on a suitable test facility.
 
+## Offline source copies
+
+- [www-diyauto-com-proefi-install-guide-by-josh-s-ddb25690.html](../../references/source-archive/www-diyauto-com-proefi-install-guide-by-josh-s-ddb25690.html) — archived.
+
+[Complete source archive index](../../references/source-archive/README.md)

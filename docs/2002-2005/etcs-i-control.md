@@ -34,3 +34,11 @@ Use a supported throttle/pedal assembly if factory compatibility cannot be verif
 - [Toyota engine control new car features](https://jzgte.com/tech/jce10/New%20Features%20-%20Engine%20Control%20System.pdf)
 - [Lexus electronic throttle training](https://media.lexus.ca/content/dam/media-lexus/general/fact-sheets/Tab_9_-_Electronic_Throttle_Control_System_-_How_it_works.pdf)
 - [Pro128 specifications](https://proefi.com/product/pro128-ecu/)
+
+## Offline source copies
+
+- [jzgte-com-New-Features---Engine-Control-System-56a7012b.pdf](../../references/source-archive/jzgte-com-New-Features---Engine-Control-System-56a7012b.pdf) — archived.
+- [media-lexus-ca-Tab_9_-_Electronic_Throttle_Control_System_-_How_it_works-48682f01.pdf](../../references/source-archive/media-lexus-ca-Tab_9_-_Electronic_Throttle_Control_System_-_How_it_works-48682f01.pdf) — archived.
+- [proefi-pro128.html](../../references/archives/proefi-pro128.html) — archived.
+
+[Complete source archive index](../../references/source-archive/README.md)
