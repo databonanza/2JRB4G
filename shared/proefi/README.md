@@ -6,13 +6,14 @@ Vehicle-specific files are stored under the matching engine folder. Shared softw
 
 ## Vehicle sections
 
-- [2J Lexus IS300](../../2J/references/proefi/Lexus-IS300/README.md)
+- [2J Lexus IS300](../../2J/IS300/references/proefi/Lexus-IS300/README.md)
+- [2J Toyota Supra](../../2J/Supra/README.md)
 - [4G Mitsubishi Eclipse/Talon](../../4G/references/proefi/Mitsubishi-Eclipse/README.md)
 - [RB Nissan Skyline](../../RB/references/proefi/Nissan-Skyline/README.md)
 
 ## Shared Pro128 references
 
-- [Lexus Pro128 pinout, 1998–2001](../../2J/references/proefi/Lexus-IS300/pro128_1998-2001_lexus-pinout.pdf)
+- [Lexus Pro128 pinout, 1998–2001](../../2J/IS300/references/proefi/Lexus-IS300/pro128_1998-2001_lexus-pinout.pdf)
 - [Universal Pro128 flying-lead harness pinout](pro128_universal_flying_lead_pinout.pdf)
 - [Pro4 CAN display/logger cable](pro4-can-display-logger-cable.pdf)
 - [EGT sensor](egt-sensor.pdf)

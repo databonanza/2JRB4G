@@ -1,4 +1,4 @@
-2J/references/archives/*.html -text
-2J/references/source-archive/** -text -whitespace
+2J/IS300/references/archives/*.html -text
+2J/IS300/references/source-archive/** -text -whitespace
 shared/proefi/Software-and-Firmware/Installers/*.exe filter=lfs diff=lfs merge=lfs -text
 shared/proefi/Software-and-Firmware/Installers/*.zip filter=lfs diff=lfs merge=lfs -text
