@@ -1,22 +1,16 @@
-# 2JRB4G engine documentation
+# 2JRB4G engine and ECU archive
 
-This repository organizes vehicle and ECU research by engine family and keeps ECU brand archives distinct. Use the matching platform folder for vehicle-specific material; shared software manuals are grouped by ECU brand.
+This repository collects platform-specific wiring, ECU application files, software, and technical references for Toyota 2JZ, Mitsubishi 4G63, and Nissan RB builds. Platform material is separated by engine family. ECU brand archives are kept in their own sections so maps, manuals, and software are not confused across systems.
 
-## Engine sections
+## Platforms
 
-- [2J — Toyota 2JZ](2J/README.md): separate Lexus IS300 and Toyota Supra folders with vehicle-specific wiring and ProEFI material.
-- [4G — Mitsubishi 4G63 / Eclipse and Talon](4G/README.md): ProEFI pinouts and the separate Evo 8/9 package. The Evo package is not Eclipse firmware.
-- [RB — Nissan Skyline](RB/README.md): ProEFI and EMU Black material for Skyline applications.
+- [2J — Toyota 2JZ](2J/README.md): Lexus IS300 and Supra references in separate folders, with distinct ProEFI and EMU Black archives.
+- [4G — Mitsubishi 4G63](4G/README.md): Eclipse/Talon and Lancer Evolution references. Evo application files are labeled separately and are not presented as Eclipse/Talon files.
+- [RB — Nissan Skyline](RB/README.md): RB20, RB25, and RB26 platform references, including distinct ProEFI and EMU Black materials.
 
-## ECU-specific archives
+## ECU archives
 
-- [EMU Black archive](shared/emublack/README.md): archived V2/V3 software, vendor changelogs, hardware documents, and wiring guides. Platform-specific maps and adapter manuals are under each platform’s `EmuBlack/` folder.
-- [Repository changelog](CHANGELOG.md): dated summaries of content and organization changes.
+- [ProEFI](shared/proefi/README.md): software installers, accessory documents, ECU setup and build instructions, plus links to platform-specific ProEFI application files.
+- [ECUMaster EMU Black](shared/emublack/README.md): archived V2/V3 software, vendor software changelogs, hardware documentation, wiring guides, and links to platform-specific maps and adapter manuals.
 
-## Shared ProEFI material
-
-[Shared ProEFI software, accessories, and ECU build instructions](shared/proefi/README.md) includes the V5.37 and V6.63 installers, sensor and accessory references, and the general firmware/build workflow.
-
-## Repository copies
-
-The GitHub and private GitLab copies use the same project name, `2JRB4G`. Large ProEFI installers are tracked with Git LFS.
+See the [repository changelog](CHANGELOG.md) for dated summaries of additions and reorganization. Large installer files use Git LFS.

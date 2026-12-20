@@ -22,3 +22,8 @@ This changelog records the repository's content and organization changes. Vendor
 ## Earlier repository history
 
 Use the Git commit history for changes preceding these dated summary entries.
+
+## 2026-12-20 (README organization)
+
+- Rewrote the root README as a repository-level guide to the 2J, 4G, and RB platform sections and the separate ProEFI and EMU Black archives.
+- Kept IS300-specific wiring, transmission, HVAC, MPX, and ProEFI details in the 2J/IS300 README and made the 2J index explain the IS300/Supra split.
