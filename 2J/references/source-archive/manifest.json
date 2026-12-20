@@ -1,0 +1,434 @@
+[
+  {
+    "source": "https://all4swap.com/images/man_en/c2e_mpx_altezza_110_en.png",
+    "used_by": [
+      "2J/docs/2001/all4swap-style-interface.md",
+      "2J/docs/2002-2005/all4swap-style-interface.md",
+      "2J/references/archives/README.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "existing",
+    "file": "2J/references/archives/all4swap-can-mpx.png",
+    "sha256": "d2540f7d1e57ebf06db15ca48f3966eb1c8aa0fd009725eeb5d175e3c2668f2f"
+  },
+  {
+    "source": "https://all4swap.com/images/man_en/u707_mpx_altezza_110_en.png",
+    "used_by": [
+      "2J/docs/2001/all4swap-style-interface.md",
+      "2J/docs/2001/mpx-can-gateway.md",
+      "2J/docs/2001/stock-ecu-replacement.md",
+      "2J/references/archives/README.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "existing",
+    "file": "2J/references/archives/all4swap-u707.png",
+    "sha256": "869829ef6450169db501c960f15c4c9ca464fc9fcd1b63816f2240f6234f77c3"
+  },
+  {
+    "source": "https://all4swap.com/man",
+    "used_by": [
+      "2J/docs/2001/all4swap-style-interface.md",
+      "2J/docs/2002-2005/all4swap-style-interface.md",
+      "2J/references/archives/README.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "existing",
+    "file": "2J/references/archives/all4swap-manuals.html",
+    "sha256": "45b1d56b7b78745df0657214954e0a61c2b12dd66b60d5a6a840bbde24143cdf"
+  },
+  {
+    "source": "https://all4swap.com/product/is300",
+    "used_by": [
+      "2J/docs/2001/all4swap-style-interface.md",
+      "2J/docs/2002-2005/all4swap-style-interface.md",
+      "2J/references/archives/README.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "existing",
+    "file": "2J/references/archives/all4swap-is300.html",
+    "sha256": "0a7d78dcf6ae21f9a2ce3cc44bf4c1782b4702eb7aa188837f0c218e574cd76e"
+  },
+  {
+    "source": "https://at-manuals.com/wp-content/uploads/2016/manuals/Manual%20A650E.pdf",
+    "used_by": [
+      "2J/docs/2001/a650e-control.md",
+      "2J/docs/2002-2005/a650e-control.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "saved",
+    "file": "2J/references/source-archive/at-manuals-com-Manual-A650E-3586da26.pdf",
+    "sha256": "180069dd770e232e7d9cdd21e38f530ad2c66b856f0093ef086bdd345d8e458a",
+    "resolved_url": "https://at-manuals.com/wp-content/uploads/2016/manuals/Manual%20A650E.pdf"
+  },
+  {
+    "source": "https://bee-mfg.com/wp-content/uploads/2023/01/IS300-wiring-diagrams-2004.pdf",
+    "used_by": [
+      "2J/docs/2002-2005/mpx-network.md",
+      "2J/references/archives/README.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "existing",
+    "file": "2J/references/archives/is300-2004-ewd545u.pdf",
+    "sha256": "177a58a22619a210a2dbf763ec2f677c27b8e7952d05b5e6aadb64d67daa9a6f"
+  },
+  {
+    "source": "https://charm.li/Lexus/2002/IS%20300%20L6-3.0L%20%282JZ-GE%29/Repair%20and%20Diagnosis/Heating%20and%20Air%20Conditioning/Description%20and%20Operation/",
+    "used_by": [
+      "2J/docs/2001/hvac-control.md",
+      "2J/docs/2002-2005/hvac-control.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "assets": [],
+    "status": "saved",
+    "file": "2J/references/source-archive/charm-li-Description-and-Operation-72ea2b91.html",
+    "sha256": "4d7dfa5e998c906b52f850fb44b3e4b764da6f5b30231795bed1bc97a9c7d93f",
+    "resolved_url": "https://charm.li/Lexus/2002/IS%20300%20L6-3.0L%20%282JZ-GE%29/Repair%20and%20Diagnosis/Heating%20and%20Air%20Conditioning/Description%20and%20Operation/"
+  },
+  {
+    "source": "https://charm.li/Lexus/2004/IS%20300%20L6-3.0L%20%282JZ-GE%29/Repair%20and%20Diagnosis/Heating%20and%20Air%20Conditioning/Testing%20and%20Inspection/Component%20Tests%20and%20General%20Diagnostics/Compressor%20Magnetic%20Clutch%20Circuit/",
+    "used_by": [
+      "2J/docs/2001/hvac-control.md",
+      "2J/docs/2002-2005/hvac-control.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "assets": [
+      "1599fd556a83c76e55263c8d49a93e317034eed8765bdc6ad90f2608492255d5.png",
+      "4bbf6544a494c0fabad341e4d8e31b6180f34734128a452e729a793af7dad94b.png",
+      "e7c8ab873bd1a9a87526495fb7abf5c9954790583feaf5f546935b59e73315b7.png"
+    ],
+    "status": "saved",
+    "file": "2J/references/source-archive/charm-li-Compressor-Magnetic-Clutch-Circuit-9aab76d3.html",
+    "sha256": "63a3abd4c69a9ce30ee245df5216994ea21317c20ffe2db46cb40e858be92a32",
+    "resolved_url": "https://charm.li/Lexus/2004/IS%20300%20L6-3.0L%20%282JZ-GE%29/Repair%20and%20Diagnosis/Heating%20and%20Air%20Conditioning/Testing%20and%20Inspection/Component%20Tests%20and%20General%20Diagnostics/Compressor%20Magnetic%20Clutch%20Circuit/"
+  },
+  {
+    "source": "https://charm.li/Lexus/2005/IS%20300%20L6-3.0L%20%282JZ-GE%29/Repair%20and%20Diagnosis/A%20L%20L%20%20Diagnostic%20Trouble%20Codes%20%28%20DTC%20%29/Testing%20and%20Inspection/B%20Code%20Charts/B1422/",
+    "used_by": [
+      "2J/docs/2001/hvac-control.md",
+      "2J/docs/2002-2005/hvac-control.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "assets": [
+      "5b4123c30b40ce04b8b2282305d6ca34416fe21012471576712fafb39f674c0c.png",
+      "5ec044473c58e115bbf783dc38e0c386ae1dcb9195fa0263a22af897c6c4f1da.png",
+      "ca2b46d25a5d279c9e850e970674886ba2148dd1201929b7f30fe5a5c2aacaa9.png",
+      "cb6aeaa4a9310a470c31eba6dfae3c81bfc769296d7eb709cc5a9b4e1b93613b.png"
+    ],
+    "status": "saved",
+    "file": "2J/references/source-archive/charm-li-B1422-365550e9.html",
+    "sha256": "27340cad8bd49e0cc8da75f8824263bc8f5bdef4eda1205e00e3f2555c0623bf",
+    "resolved_url": "https://charm.li/Lexus/2005/IS%20300%20L6-3.0L%20%282JZ-GE%29/Repair%20and%20Diagnosis/A%20L%20L%20%20Diagnostic%20Trouble%20Codes%20%28%20DTC%20%29/Testing%20and%20Inspection/B%20Code%20Charts/B1422/"
+  },
+  {
+    "source": "https://github.com/fiztech-code/BeanMPX",
+    "used_by": [
+      "2J/docs/2001/all4swap-style-interface.md",
+      "2J/docs/2001/mpx-can-gateway.md",
+      "2J/docs/2001/stock-ecu-replacement.md",
+      "2J/docs/2002-2005/all4swap-style-interface.md",
+      "2J/references/archives/README.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "existing",
+    "file": "2J/references/archives/beanmpx-master.zip",
+    "sha256": "155e8ad1a10dcc097cbdf7f5e8443adc7485278f8c8d23f3a6b53b8af4f5a0eb"
+  },
+  {
+    "source": "https://github.com/specadmin/toyota-mpx/blob/master/MPX-codes.md",
+    "used_by": [
+      "2J/docs/2001/mpx-can-gateway.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "assets": [
+      "0e4407f07a132ae040a21b715a1f6eff2abe5d1fc197d25ed6945ad24281695e.webp",
+      "3e5d20042f0f399d7afb9500d2aea9a9daca437357e67b83552e89886cb57d14.webp",
+      "40d625173c2b48a53d233f17108ae5fd075b5d09bba21ebe7efcce7ad5b0c588.webp",
+      "4985861b2d9b9505f57f77abb82d34769cabfc53f79011902fd46699eddaffc4.webp",
+      "4d7bd3a84d8fb1c301955edfec540eb1f7e3f47d20ed375a71821da406ca2317.webp",
+      "69867f16e48ffbeba7cd78f133004ba0070e468e6fb7240a4fc5652d09eb9961.webp",
+      "d3663b15a5577f881c0d24d2c09cf169134223fb5c56a1ee927fafe33dae4697.webp"
+    ],
+    "status": "saved",
+    "file": "2J/references/source-archive/toyota-mpx-codes.md",
+    "sha256": "1c0c198f1685e401bcd8b2dd9211c1abcb9bc24cc76b459197bffeca919725dc",
+    "resolved_url": "https://github.com/specadmin/toyota-mpx/blob/master/MPX-codes.md",
+    "copy_source": "https://raw.githubusercontent.com/specadmin/toyota-mpx/master/MPX-codes.md",
+    "license_file": "2J/references/source-archive/toyota-mpx-LICENSE.txt",
+    "note": "GPL-3.0; license included."
+  },
+  {
+    "source": "https://jzgte.com/tech/jce10/New%20Features%20-%20Engine%20Control%20System.pdf",
+    "used_by": [
+      "2J/docs/2001/etcs-i-control.md",
+      "2J/docs/2001/vvt-i-control.md",
+      "2J/docs/2002-2005/etcs-i-control.md",
+      "2J/docs/2002-2005/vvt-i-control.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "saved",
+    "file": "2J/references/source-archive/jzgte-com-New-Features---Engine-Control-System-56a7012b.pdf",
+    "sha256": "414866943c4e183f4e291b16b7a2fce21df8f89cbf209b1f8fafd48959fac575",
+    "resolved_url": "https://jzgte.com/tech/jce10/New%20Features%20-%20Engine%20Control%20System.pdf"
+  },
+  {
+    "source": "https://lexus.solar3.eu/ncf/ncf204e/m_nf_0056.pdf",
+    "used_by": [
+      "2J/docs/2001/a650e-control.md",
+      "2J/docs/2002-2005/a650e-control.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "related-copy",
+    "error": "HTTPSConnectionPool(host='lexus.solar3.eu', port=443): Max retries exceeded with url: /ncf/ncf204e/m_nf_0056.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='lexus.solar3.eu', port=443): Failed to resolve 'lexus.solar3.eu' ([Errno 11001] getaddrinfo failed)\"))",
+    "file": "2J/references/source-archive/is300-rm870e-a650e.pdf",
+    "copy_source": "https://jdmfsm.info/Auto/Japan/Lexus/IS/XE10%20IS200%20IS300%20%281998-2005%29/2001%20IS200%20Service%20Manual%20Europe%20%28RM684E%29/2002%20IS300%20IS200%20Service%20Manual%20Supplement%20Europe%20%28RM870E%29/06%20Automatic%20Transmission%20A650E.pdf",
+    "sha256": "7ce39afff15735cedd2ca1cfd20f4802864b496410ed6b40904ba854d146514f",
+    "note": "Related IS300 repair-manual chapter; original linked PDF was unavailable to the archive host. Not the identical publication."
+  },
+  {
+    "source": "https://lexus.solar3.eu/ncf/ncf204e/m_nf_0063.pdf",
+    "used_by": [
+      "2J/docs/2001/a650e-control.md",
+      "2J/docs/2002-2005/a650e-control.md",
+      "2J/docs/a650e-controller-development.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "related-copy",
+    "error": "HTTPSConnectionPool(host='lexus.solar3.eu', port=443): Max retries exceeded with url: /ncf/ncf204e/m_nf_0063.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='lexus.solar3.eu', port=443): Failed to resolve 'lexus.solar3.eu' ([Errno 11001] getaddrinfo failed)\"))",
+    "file": "2J/references/source-archive/is300-rm870e-a650e.pdf",
+    "copy_source": "https://jdmfsm.info/Auto/Japan/Lexus/IS/XE10%20IS200%20IS300%20%281998-2005%29/2001%20IS200%20Service%20Manual%20Europe%20%28RM684E%29/2002%20IS300%20IS200%20Service%20Manual%20Supplement%20Europe%20%28RM870E%29/06%20Automatic%20Transmission%20A650E.pdf",
+    "sha256": "7ce39afff15735cedd2ca1cfd20f4802864b496410ed6b40904ba854d146514f",
+    "note": "Related IS300 repair-manual chapter; original linked PDF was unavailable to the archive host. Not the identical publication."
+  },
+  {
+    "source": "https://lexus.solar3.eu/rm/rm870e/m_at_0002.pdf",
+    "used_by": [
+      "2J/docs/2001/a650e-control.md",
+      "2J/docs/2002-2005/a650e-control.md",
+      "2J/docs/a650e-controller-development.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "related-copy",
+    "error": "HTTPSConnectionPool(host='lexus.solar3.eu', port=443): Max retries exceeded with url: /rm/rm870e/m_at_0002.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='lexus.solar3.eu', port=443): Failed to resolve 'lexus.solar3.eu' ([Errno 11001] getaddrinfo failed)\"))",
+    "file": "2J/references/source-archive/is300-rm870e-a650e.pdf",
+    "copy_source": "https://jdmfsm.info/Auto/Japan/Lexus/IS/XE10%20IS200%20IS300%20%281998-2005%29/2001%20IS200%20Service%20Manual%20Europe%20%28RM684E%29/2002%20IS300%20IS200%20Service%20Manual%20Supplement%20Europe%20%28RM870E%29/06%20Automatic%20Transmission%20A650E.pdf",
+    "sha256": "7ce39afff15735cedd2ca1cfd20f4802864b496410ed6b40904ba854d146514f",
+    "note": "Related IS300 repair-manual chapter; original linked PDF was unavailable to the archive host. Not the identical publication."
+  },
+  {
+    "source": "https://lexus.solar3.eu/rm/rm870e/m_di_0240.pdf",
+    "used_by": [
+      "2J/docs/a650e-controller-development.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "related-copy",
+    "error": "HTTPSConnectionPool(host='lexus.solar3.eu', port=443): Max retries exceeded with url: /rm/rm870e/m_di_0240.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='lexus.solar3.eu', port=443): Failed to resolve 'lexus.solar3.eu' ([Errno 11001] getaddrinfo failed)\"))",
+    "file": "2J/references/source-archive/is300-rm870e-a650e.pdf",
+    "copy_source": "https://jdmfsm.info/Auto/Japan/Lexus/IS/XE10%20IS200%20IS300%20%281998-2005%29/2001%20IS200%20Service%20Manual%20Europe%20%28RM684E%29/2002%20IS300%20IS200%20Service%20Manual%20Supplement%20Europe%20%28RM870E%29/06%20Automatic%20Transmission%20A650E.pdf",
+    "sha256": "7ce39afff15735cedd2ca1cfd20f4802864b496410ed6b40904ba854d146514f",
+    "note": "Related IS300 repair-manual chapter; original linked PDF was unavailable to the archive host. Not the identical publication."
+  },
+  {
+    "source": "https://lexus.solar3.eu/rm/rm870e/m_di_0629.pdf",
+    "used_by": [
+      "2J/docs/2001/hvac-control.md",
+      "2J/docs/2002-2005/hvac-control.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "related-copy",
+    "error": "HTTPSConnectionPool(host='lexus.solar3.eu', port=443): Max retries exceeded with url: /rm/rm870e/m_di_0629.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='lexus.solar3.eu', port=443): Failed to resolve 'lexus.solar3.eu' ([Errno 11001] getaddrinfo failed)\"))",
+    "file": "2J/references/source-archive/is300-rm870e-air-conditioning.pdf",
+    "copy_source": "https://jdmfsm.info/Auto/Japan/Lexus/IS/XE10%20IS200%20IS300%20%281998-2005%29/2001%20IS200%20Service%20Manual%20Europe%20%28RM684E%29/2002%20IS300%20IS200%20Service%20Manual%20Supplement%20Europe%20%28RM870E%29/11%20Air%20Conditioning.pdf",
+    "sha256": "1eb61f9cc6b6230d66fce2d65aff08fe37ca84b623ba31fc9a2b6a4d973bfc1c",
+    "note": "Related IS300 repair-manual chapter; original linked PDF was unavailable to the archive host. Not the identical publication."
+  },
+  {
+    "source": "https://maxxecu.se/webhelp/wirings-auto_transmission-toyota_a650e.html",
+    "used_by": [
+      "2J/docs/2001/a650e-control.md",
+      "2J/docs/2002-2005/a650e-control.md",
+      "2J/docs/a650e-controller-development.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "assets": [
+      "66915c1ca194817f367d631257671cd8f6ced5ccd85c1ca4efe7e089221f0891.png",
+      "927051f8638963ae5fc29e34b0311995060c3e41eba56ba32f8d49c29a8bd94a.png",
+      "e41de375b7e5a8c4797f7093d3c163d79780ae4fe6ce2e2ea9fe6d5a528d6a7e.png",
+      "e75ee7c94ed832a06c928141e9a754fcd28a656c698f56b8c4d4799850b1f82e.png",
+      "f3c8b85fc9ac0d96c58e07943503d89cfb6acb0a2c276fa0d4e3d4cb39247ac6.png"
+    ],
+    "status": "saved",
+    "file": "2J/references/source-archive/maxxecu-se-wirings-auto_transmission-toyota_a650e-010d72fe.html",
+    "sha256": "8743b993245630c6fd9a23f4332594d8e29377d58a854099337bfffd7e5f57ef",
+    "resolved_url": "https://maxxecu.se/webhelp/wirings-auto_transmission-toyota_a650e.html"
+  },
+  {
+    "source": "https://media.lexus.ca/content/dam/media-lexus/general/fact-sheets/Tab_9_-_Electronic_Throttle_Control_System_-_How_it_works.pdf",
+    "used_by": [
+      "2J/docs/2001/etcs-i-control.md",
+      "2J/docs/2002-2005/etcs-i-control.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "saved",
+    "file": "2J/references/source-archive/media-lexus-ca-Tab_9_-_Electronic_Throttle_Control_System_-_How_it_works-48682f01.pdf",
+    "sha256": "c3a0f9a774ff13b3129b030ab7894b0f9184282af642d98b75cd1ce0b83ba859",
+    "resolved_url": "https://media.lexus.ca/content/dam/media-lexus/general/fact-sheets/Tab_9_-_Electronic_Throttle_Control_System_-_How_it_works.pdf"
+  },
+  {
+    "source": "https://proefi.com/product/pro128-ecu/",
+    "used_by": [
+      "2J/docs/2001/a650e-control.md",
+      "2J/docs/2001/all4swap-style-interface.md",
+      "2J/docs/2001/etcs-i-control.md",
+      "2J/docs/2001/mpx-can-gateway.md",
+      "2J/docs/2001/stock-ecu-replacement.md",
+      "2J/docs/2001/traction-control.md",
+      "2J/docs/2001/vvt-i-control.md",
+      "2J/docs/2002-2005/a650e-control.md",
+      "2J/docs/2002-2005/all4swap-style-interface.md",
+      "2J/docs/2002-2005/etcs-i-control.md",
+      "2J/docs/2002-2005/vvt-i-control.md",
+      "2J/docs/a650e-controller-development.md",
+      "2J/references/archives/README.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "existing",
+    "file": "2J/references/archives/proefi-pro128.html",
+    "sha256": "ceb481e90f5084e066e577f8fcdd7bf8774d37c1e7318a85624e7cb2cebf10dc"
+  },
+  {
+    "source": "https://saemobilus.sae.org/papers/body-electronics-area-network-bean-970297",
+    "used_by": [
+      "2J/docs/2001/mpx-can-gateway.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "assets": [
+      "2d83eddc547d6007a2194c63c3632ff34e3d1f8f5b2566296a5850b164c6dc83.svg"
+    ],
+    "status": "saved",
+    "file": "2J/references/source-archive/saemobilus-sae-org-body-electronics-area-network-bean-970297-369d3e84.html",
+    "sha256": "e1828f89a3a40073ccc2dee65e7fdcfd6c8169a537d87c3b69a69b253139233b",
+    "resolved_url": "https://saemobilus.sae.org/papers/body-electronics-area-network-bean-970297",
+    "note": "Public landing page and abstract only. Full paper requires licensed access."
+  },
+  {
+    "source": "https://static.nhtsa.gov/odi/inv/2021/INRD-PE21005-17299.pdf",
+    "used_by": [
+      "2J/docs/2001/stock-ecu-replacement.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "saved",
+    "file": "2J/references/source-archive/static-nhtsa-gov-INRD-PE21005-17299-a5984e5a.pdf",
+    "sha256": "4129f81dc9b51c2654fd31797f7b6cb0de350d982909d68ef0cbe29cdb0ee6f6",
+    "resolved_url": "https://static.nhtsa.gov/odi/inv/2021/INRD-PE21005-17299.pdf"
+  },
+  {
+    "source": "https://www.2jzgarage.com/wp-content/uploads/2013/04/2002_to_2005_Wiring_Diagram.pdf",
+    "used_by": [
+      "2J/docs/2002-2005/all4swap-style-interface.md",
+      "2J/docs/2002-2005/mpx-network.md",
+      "2J/references/archives/README.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "existing",
+    "file": "2J/references/archives/is300-2002-2005-ewd451u.pdf",
+    "sha256": "80fc98b8963068f6ebb0ef0c0ca06a869f0edb6d98d7e70195d4247cae43e45d"
+  },
+  {
+    "source": "https://www.analog.com/en/resources/analog-dialogue/articles/current-measurement-in-solenoids.html",
+    "used_by": [
+      "2J/docs/a650e-controller-development.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "status": "unavailable",
+    "error": "HTTPSConnectionPool(host='www.analog.com', port=443): Read timed out. (read timeout=25)",
+    "retry_error": "HTTPSConnectionPool(host='www.analog.com', port=443): Read timed out. (read timeout=60)",
+    "note": "Original page timed out. The local engineering note and TI reference cover the relevant current-sensing concept.",
+    "related_file": "2J/references/source-archive/solenoid-current-note.md"
+  },
+  {
+    "source": "https://www.ddzheng.cc/?p=1355",
+    "used_by": [
+      "2J/docs/2001/mpx-can-gateway.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "assets": [
+      "02c9c55f6c7c63187ac335675b5a0710143b966884ad04212fc134835adfc7b0.png",
+      "2333bac122c0820f383caf4d5f737785015f35b66d1e6263e4fae0ae2109169e.png",
+      "28f66fbf4e424719220fc2263375a06eff6322991cc55b17141971668766a220.jpg",
+      "46d57edb39542c4cc212ebb59c5a8fa8516e0708a8376e0a2ea045ffe783bbaa.jpg",
+      "607d0d428fb6653689134fc7fea2a9c65beccec81bb72d102bfed84e5042ae43.png",
+      "80c9e2584e153f3033fcd55cc4976da2a2f5b2a8a221af5fd7fa83389bdf5d08.png",
+      "84bf714f7595a02fa13ef67afc4cbe5e690768a270827220fae47a1c659016c8.png",
+      "96bafe7f0252215bfd7075aa1e81563eb181ba40b8c8dad54eeb2da6c46f9c9b.png",
+      "9dbfb4441828aea403f6d15f0f9fd84e093a00e1a039a208b895c42df36ae377.jpg",
+      "a2ac062a26667e3648f5f4a4169cdc1a84013e28155776f410f0fd75d65341a2.jpg",
+      "a37333453a0d3e4c8393047c6d08b550036384042ee351cd3c12853e8cfa73e5.png",
+      "de845a4cd6a4c8979ba734b205010abefb3e4b0fd36bf6f386b15564674c2e27.jpg",
+      "ea089b13d104c66eaa88af297f1fba77e5336044bfb4954baa87bf38e3e92afd.jpg"
+    ],
+    "status": "saved",
+    "file": "2J/references/source-archive/www-ddzheng-cc-677dc7dc.html",
+    "sha256": "ddad473d68d3ffbfd3d388fd7f9ee1967305994dce00583db2fd6c1770f62080",
+    "resolved_url": "https://www.ddzheng.cc/?p=1355"
+  },
+  {
+    "source": "https://www.diyauto.com/manufacturers/toyota/generations/supra-a80/diys/proefi-install-guide-by-josh-s",
+    "used_by": [
+      "2J/docs/2001/traction-control.md",
+      "2J/docs/2002-2005/traction-control.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "assets": [
+      "00db66693e71de0cf4942a176e81a89fe0c245348ddbf50c623cc409eea92740.jpg",
+      "03f4332db738c8ee89f7830bcff42ee169b4de6c51ac48f2720e13cb2433d98f.jpg",
+      "23e170aa6ac7fd346e41520ed81f71f3000f01a33c28e1407744eb8ca3b2e1ff.jpg",
+      "27c7cbace040823ac06682c154aff5a290f6f8402d4c1cef25b82360fa0bd9d1.jpg",
+      "2f46e7786f18b326d0393c2f0af44d89310d1ec14f318eba1ee4e358851c3bc5.jpg",
+      "40afdcee07509153479797749808fd0bad5623565359d8d64b5dbb22a56c3653.jpg",
+      "423e0a15fcdbae80ef697aa615655fae5d3e0eb692c9850dac5f0e108583887a.jpg",
+      "4be31b6b8b54c6e8dd5b0e67bc79f8904e168835416549688d0437d5a990604c.jpg",
+      "5bf129953f4d2881b410e91b57b7409c22b4d5b5fdf763cf6dcf2a3731d8c855.jpg",
+      "6501b2ee218dc953f8edafb87569fe1db2f02346c195406c0a79683178885151.jpg",
+      "651188fa697e3261822b96e5976f0c994a12b281d3ab3f73f6c707d5538cfaa8.jpg",
+      "6bc72cd1a560b84244050d63d559e5784230b6a750c368bdb98cc7790f2d7836.png",
+      "7a082b8da788b446b0cb1e857ce0ba0b9d9da2f8e5585177a4b617d0ed2f6edc.jpg",
+      "7eacc4bee1e46aaa3f7818ddad5346ec0dd7e37a73735b2585419cba0bcabc3b.jpg",
+      "817b896110f44140bead98d8151740c093fb2bc9ad146be99fedf13395cd689e.jpg",
+      "8925e8cf49b5a42a12adda5968e1136067e3ac523b6b01674291f4407feff5f6.jpg",
+      "8b898f9e6c328b13b5d3214e7580ae679fb9f59328338dcc8507fd2b0d07012b.jpg",
+      "96451369c393377dc89cfab893205fc8d0d385398781f5581ac6247cd690a1c4.jpg",
+      "9b57defe42f9cf56b17547e8349f811e6e9e10224e4d0cf543af416c6f5d5fdd.jpg",
+      "9eed16475d0d90e1ae0c364e976886c0aaf1f9972e4482ad76fa4164262ef61b.jpg",
+      "a154acc00abfc6da45801cc1e98ac70628f5e820f3d34f5c0d88d9cc51145949.jpg",
+      "a57aa961654d73e90f66c85635d4c1be4b131f9a9070c6b70563aa301b02478d.jpg",
+      "b695887b7e1f05e5d84e32ad53ff48a12bfad15a773f8f7331c4ba486fcf16f1.jpg",
+      "b99c2c3e68b8d65d61b713ef8e3c8e21015605911d61906c20f5b90fad1b6530.jpg",
+      "c0565be7d07f45a2a1fab528c85f7ba580a05b89d11c6abdababb6b86a988a7a.jpg",
+      "c575787695367b1c5fcb5b4c9a1319137fe13e62e065a4a0fe3405e297769a1e.jpg",
+      "ca8e3132e6aa686624fd13cee70513eb1408a5fc59c882cc075ce1e527966c67.png",
+      "cfab31d446f9496a0f0a41c2400dcfb8c2335a0ea355848654d048122e4aed8e.jpg",
+      "d97e5b676659f519f2bb11a04fb2dd6cb4bc9bd3b4f4a0b168c5d4bc78f1b3e1.jpg",
+      "e10b8ad191192eef7b3a51ff496bc3e5ccdc2a07559f780bdc40a09303e31dc5.jpg",
+      "e97552f5e46bf93b7e10f03fbddb3a0476e1f519b40b18c52dc043cf2437ebd7.jpg",
+      "ed2338500a6bd6683dc86d93eccaf504b94c80c95e4ee5e36127582911faa80b.jpg",
+      "ff5a11df3732183b9a49607b58bd986f0b7acd1ea750ffb6c0ed661e7848b1ce.jpg",
+      "ffae6dbaa52ba87743a10400cacbbbec9f0da2745c8cc7cd9c6f6992ab8e38e6.jpg"
+    ],
+    "status": "saved",
+    "file": "2J/references/source-archive/www-diyauto-com-proefi-install-guide-by-josh-s-ddb25690.html",
+    "sha256": "6e88dd6afaf742183e66279837e8fceda859137df587785e11887162dbc42af2",
+    "resolved_url": "https://www.diyauto.com/manufacturers/toyota/generations/supra-a80/diys/proefi-install-guide-by-josh-s"
+  },
+  {
+    "source": "https://www.ti.com/tool/TIDA-01506",
+    "used_by": [
+      "2J/docs/a650e-controller-development.md"
+    ],
+    "captured_utc": "2026-12-18T18:52:07.524042+00:00",
+    "assets": [],
+    "status": "saved",
+    "file": "2J/references/source-archive/www-ti-com-TIDA-01506-54670cfd.html",
+    "sha256": "b52b8096f2f9870850a7aa23cb54b38ab75958bd07ea88c84fbda0d0c3fb1818",
+    "resolved_url": "https://www.ti.com/tool/TIDA-01506"
+  }
+]

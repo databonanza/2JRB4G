@@ -1,16 +1,18 @@
-# ProEFI reference archive
+# Shared ProEFI reference archive
 
 This folder groups ProEFI material by vehicle and keeps shared ECU, accessory, and software references separate. The car-specific documents added from the Internet Archive are captured copies of ProEFI's public files. Calibration/software availability notes distinguish archived binaries from pages that only linked to files.
 
+Vehicle-specific files are stored under the matching engine folder. Shared software, programming steps, and accessory material live here.
+
 ## Vehicle sections
 
-- [Lexus IS300](Lexus-IS300/README.md)
-- [Mitsubishi Eclipse](Mitsubishi-Eclipse/README.md)
-- [Nissan Skyline](Nissan-Skyline/README.md)
+- [2J Lexus IS300](../../2J/references/proefi/Lexus-IS300/README.md)
+- [4G Mitsubishi Eclipse/Talon](../../4G/references/proefi/Mitsubishi-Eclipse/README.md)
+- [RB Nissan Skyline](../../RB/references/proefi/Nissan-Skyline/README.md)
 
 ## Shared Pro128 references
 
-- [Lexus Pro128 pinout, 1998–2001](Lexus-IS300/pro128_1998-2001_lexus-pinout.pdf)
+- [Lexus Pro128 pinout, 1998–2001](../../2J/references/proefi/Lexus-IS300/pro128_1998-2001_lexus-pinout.pdf)
 - [Universal Pro128 flying-lead harness pinout](pro128_universal_flying_lead_pinout.pdf)
 - [Pro4 CAN display/logger cable](pro4-can-display-logger-cable.pdf)
 - [EGT sensor](egt-sensor.pdf)

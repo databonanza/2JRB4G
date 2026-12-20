@@ -13,7 +13,7 @@ The ProEFI instructions page links the same 1998–2001 Pro128 document in its l
 
 ProEFI's archived [IS300 vehicle page from 2023](https://web.archive.org/web/20231001162629/https://proefi.com/vehicles/lexus/is300/) also links `AAHDSA_2JVVTBase.zip` as Pro128 firmware. The Internet Archive has no captured binary for that URL; the ZIP above is the copy supplied earlier in this conversation.
 
-The current official [ProEFI Vehicles page](https://proefi.com/vehicles/) still links `AAHDSA_2JVVTBase.zip` for the IS300 Pro128 application. The package contains `AAHDSA6cza_PROD.pro128` (production file), `AAHDSA6cza.dll`, and `AAHDSA6ca_IS300Base.xcal` (base calibration). See the [build and firmware notes](../Software-and-Firmware/firmware-update-build-ecu-file.md#production-firmware-files-found).
+The current official [ProEFI Vehicles page](https://proefi.com/vehicles/) still links `AAHDSA_2JVVTBase.zip` for the IS300 Pro128 application. The package contains `AAHDSA6cza_PROD.pro128` (production file), `AAHDSA6cza.dll`, and `AAHDSA6ca_IS300Base.xcal` (base calibration). See the [shared build and firmware notes](../../../../shared/proefi/Software-and-Firmware/firmware-update-build-ecu-file.md#production-firmware-files-found).
 
 The archived [Base Calibrations page, captured 2026-06-10](https://web.archive.org/web/20260610095855/https://proefi.com/base-calibrations/) lists `AAHDSA_IS300Base.xcal`, but the Internet Archive has no captured binary for that exact URL. The ZIP above is therefore preserved as the available IS300 base package, with its distinct filename and source noted.
 

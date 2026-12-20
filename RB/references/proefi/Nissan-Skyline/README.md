@@ -18,7 +18,7 @@ This section collects ProEFI material for the R32/R33/R34 Skyline applications a
 
 ## Building and flashing
 
-Use the shared [firmware update and ECU file build guide](../Software-and-Firmware/firmware-update-build-ecu-file.md). The available ProEFI guides describe editing a calibration offline, merging it with the matching production file using **Create ECU File**, and then flashing the generated file. No RB-specific production file was recovered, so the shared steps do not make the R35 package a valid substitute.
+Use the shared [firmware update and ECU file build guide](../../../shared/proefi/Software-and-Firmware/firmware-update-build-ecu-file.md). The available ProEFI guides describe editing a calibration offline, merging it with the matching production file using **Create ECU File**, and then flashing the generated file. No RB-specific production file was recovered, so the shared steps do not make the R35 package a valid substitute.
 
 ## SHA-256 checksums
 
