@@ -37,13 +37,15 @@ This is a legacy V4 installer, not the current V6.63 software. The Internet Arch
 
 The [ProEFI programming guide](programming-your-ecu.pdf) and [Offline ECU File guide](offline-ecu-file.docx) in this folder describe the update/build process. These guides were already present in the repository from the earlier ProEFI documentation request; I found no Internet Archive captures for their current 2025 upload URLs.
 
+The production `.srz` used to build a new ECU programming file is distinct from an `.xcal` calibration. Community documentation confirms the workflow is **Create ECU File** → select the matching production SRZ → select the updated Xcal → save a new ECU file. Pro48 and Pro128 production SRZs differ. I found no public Pro128 production SRZ download to archive; ProEFI's public instruction PDFs are pinout/install documents, and the forum reference says production files are available through customer access. See [the SRZ search and build notes](firmware-update-build-ecu-file.md#srz-files-found-and-availability).
+
 1. Confirm the ECU type and the correct application firmware. The included Lexus package's firmware file is for Pro128; do not use a Pro48 firmware file with a Pro128 ECU.
 2. Open the existing calibration in Offline mode, make the needed changes, and save a new `.xcal` under a new filename.
-3. Close and reopen ProEFI software. Choose **Create ECU File**, select the matching `.pro128` firmware/application file, select the saved `.xcal`, and save the result as a new `.pro128` file. Do not overwrite the source file; wait for file creation to finish.
-4. Connect the CAN communication cable, turn the ignition on without starting the engine, reopen the software, and choose **Flash ECU**. Select the newly created `.pro128` file and allow programming to complete without interrupting power or the cable.
+3. Close and reopen ProEFI software. Choose **Create ECU File**, select the matching Pro128 production `.srz`, select the saved `.xcal`, and save the merged ECU file under a new name. Do not overwrite the source file; wait for file creation to finish.
+4. Connect the CAN communication cable, turn the ignition on without starting the engine, reopen the software, and choose **Flash ECU**. Select the newly created ECU file and allow programming to complete without interrupting power or the cable.
 5. When programming completes, switch the ignition off and wait 60 seconds before powering up again.
 
-Use software compatible with the ECU's current firmware generation. The available archived V4 installer cannot stand in for the missing V6 installer needed by a V6 firmware package. The repository does not contain a recovered V6 ECU firmware installer.
+Use software compatible with the ECU's current firmware generation and the matching Pro128 production SRZ. The available archived V4 installer cannot stand in for the current V6 installer or a missing V6 production SRZ. The repository does not contain a recovered V6 production SRZ.
 
 ## Archive search limits
 
