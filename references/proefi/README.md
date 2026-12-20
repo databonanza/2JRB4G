@@ -6,6 +6,7 @@ This folder groups ProEFI material by vehicle and keeps shared ECU, accessory, a
 
 - [Lexus IS300](Lexus-IS300/README.md)
 - [Mitsubishi Eclipse](Mitsubishi-Eclipse/README.md)
+- [Nissan Skyline](Nissan-Skyline/README.md)
 
 ## Shared Pro128 references
 
