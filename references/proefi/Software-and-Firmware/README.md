@@ -11,10 +11,10 @@ These current binaries were not captured by the Internet Archive. The links abov
 
 ## Repository copies
 
-Copies downloaded from ProEFI's official host on 2026-12-20 are attached to the [IS300-Docs GitHub release](https://github.com/databonanza/IS300-Docs/releases/tag/proefi-software-v5.37-v6.63). They were renamed to show their version numbers:
+Copies downloaded from ProEFI's official host on 2026-12-20 are stored in this folder. They are tracked with Git LFS because each exceeds GitHub's regular Git file-size limit:
 
-- [ProEFI_Setup_V5.37.exe](https://github.com/databonanza/IS300-Docs/releases/download/proefi-software-v5.37-v6.63/ProEFI_Setup_V5.37.exe) — 129,703,013 bytes; SHA-256: `2a2af9aafabdae02b4490b1e9e40183745663bf52fdcfd429877228641cccf42`.
-- [ProEFI_Setup_V6.63.zip](https://github.com/databonanza/IS300-Docs/releases/download/proefi-software-v5.37-v6.63/ProEFI_Setup_V6.63.zip) — 213,367,877 bytes; SHA-256: `ff2f261127557204410a7d38244bc9db45873ca42499be3f632146bbc790b627`.
+- [ProEFI_Setup_V5.37.exe](Installers/ProEFI_Setup_V5.37.exe) — 129,703,013 bytes; SHA-256: `2a2af9aafabdae02b4490b1e9e40183745663bf52fdcfd429877228641cccf42`.
+- [ProEFI_Setup_V6.63.zip](Installers/ProEFI_Setup_V6.63.zip) — 213,367,877 bytes; SHA-256: `ff2f261127557204410a7d38244bc9db45873ca42499be3f632146bbc790b627`.
 
 ## Archived ECU software installer
 
