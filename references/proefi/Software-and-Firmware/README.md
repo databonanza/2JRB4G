@@ -1,0 +1,34 @@
+# ProEFI software and firmware archive notes
+
+## Archived ECU software installer
+
+The Internet Archive has one captured ECU software installer:
+
+- ProEFI V4 installer, captured 2016-03-04: [download from the archived capture](https://web.archive.org/web/20160304030809id_/http://download.proefi.com/ProEFI_SetupV4.exe)
+- Captured size: 115,504,180 bytes
+- Internet Archive CDX digest: `C3A4JU5RGVOZYB3J7YNPLM7KIAWTZRWQ`
+
+This is a legacy V4 installer, not the current V6.63 software. The Internet Archive captures of ProEFI's software page link `proefi_setup.zip` (V6.63) and `ProEFI_Setup537.exe` (V5.37), but the installer binaries themselves have no archived captures. V4 is too old to use directly with V6 firmware.
+
+## ECU firmware and calibration availability
+
+- ProEFI's archived [software page](https://web.archive.org/web/20250812021509/https://proefi.com/software/) says V6 software only works with V6-or-later ECU firmware; V4-or-earlier firmware must be updated to V5 before moving to V6.
+- The archived [firmware page](https://web.archive.org/web/20260610091312/https://proefi.com/firmware/) contains no downloadable ECU firmware files.
+- The archived [base calibration page](https://web.archive.org/web/20260610095855/https://proefi.com/base-calibrations/) lists an IS300 base calibration and an Evo base calibration, but the Xcal binaries are not captured by the Internet Archive.
+- The Lexus folder contains the previously supplied 2JZ VVT ZIP with an IS300 `.xcal` and Pro128 `.pro128` file. No corresponding Eclipse package was recovered.
+
+## Firmware update and new ECU file
+
+The [ProEFI programming guide](programming-your-ecu.pdf) and [Offline ECU File guide](offline-ecu-file.docx) in this folder describe the update/build process. These guides were already present in the repository from the earlier ProEFI documentation request; I found no Internet Archive captures for their current 2025 upload URLs.
+
+1. Confirm the ECU type and the correct application firmware. The included Lexus package's firmware file is for Pro128; do not use a Pro48 firmware file with a Pro128 ECU.
+2. Open the existing calibration in Offline mode, make the needed changes, and save a new `.xcal` under a new filename.
+3. Close and reopen ProEFI software. Choose **Create ECU File**, select the matching `.pro128` firmware/application file, select the saved `.xcal`, and save the result as a new `.pro128` file. Do not overwrite the source file; wait for file creation to finish.
+4. Connect the CAN communication cable, turn the ignition on without starting the engine, reopen the software, and choose **Flash ECU**. Select the newly created `.pro128` file and allow programming to complete without interrupting power or the cable.
+5. When programming completes, switch the ignition off and wait 60 seconds before powering up again.
+
+Use software compatible with the ECU's current firmware generation. The available archived V4 installer cannot stand in for the missing V6 installer needed by a V6 firmware package. The repository does not contain a recovered V6 ECU firmware installer.
+
+## Archive search limits
+
+The Internet Archive has older directory listings of ProEFI download files, but a filename appearing in a directory listing is not a captured file. I found no downloadable captures for `AAHDSA_IS300Base.xcal`, `ADKARA_EVOBase.xcal`, V5.37, V6.63, or an Eclipse base calibration. I have not relabeled unrelated Evo files as Eclipse files.

@@ -1,24 +1,16 @@
-# ProEFI documents
+# ProEFI reference archive
 
-Downloaded from the [ProEFI instructions page](https://proefi.com/instructions/) on 2026-12-19. This folder keeps the Pro128 pinout references, general ECU setup and logging material, and accessory instructions that could apply to an IS300 installation. It excludes unrelated vehicle-specific harnesses and UTV-only material.
+This folder groups ProEFI material by vehicle and keeps shared ECU, accessory, and software references separate. The car-specific documents added from the Internet Archive are captured copies of ProEFI's public files. Calibration/software availability notes distinguish archived binaries from pages that only linked to files.
 
-## Pro128 references
+## Vehicle sections
 
-- [Lexus GS300/IS300/SC300 Pro128 pinout, 1998–2001](pro128_lexus_1998-2001_pinout.pdf) — the instructions page also links this same file under its 2002–2005 IS300/GS300 listing. The PDF itself identifies 1998–2001; do not treat it as a verified 2002–2005 pinout.
+- [Lexus IS300](Lexus-IS300/README.md)
+- [Mitsubishi Eclipse](Mitsubishi-Eclipse/README.md)
+
+## Shared Pro128 references
+
+- [Lexus Pro128 pinout, 1998–2001](Lexus-IS300/pro128_1998-2001_lexus-pinout.pdf)
 - [Universal Pro128 flying-lead harness pinout](pro128_universal_flying_lead_pinout.pdf)
-
-## ECU setup, tuning, and logging
-
-- [Programming your ECU](programming-your-ecu.pdf)
-- [Getting started](getting-started.docx)
-- [Injector data](injector-data.xls)
-- [Offline ECU file](offline-ecu-file.docx)
-- [Starting engine help](starting-engine-help.pdf)
-- [Troubleshooting](troubleshooting.pdf)
-- [Logging instructions](logging-instructions.docx)
-
-## Downloaded accessory instructions
-
 - [Pro4 CAN display/logger cable](pro4-can-display-logger-cable.pdf)
 - [EGT sensor](egt-sensor.pdf)
 - [Flex-fuel sensor cable](flex-fuel-sensor-cable.pdf)
@@ -33,9 +25,18 @@ Downloaded from the [ProEFI instructions page](https://proefi.com/instructions/)
 - [Accelerometer](accelerometer.pdf)
 - [i-Boost switch](iboost-switch.pdf)
 
-## Source documents that returned HTTP 403
+## ECU setup and logging documents
 
-These documents are listed on the instructions page and appear relevant, but ProEFI's download host returned HTTP 403 when fetched. They are not included as local files.
+- [Starting engine help](starting-engine-help.pdf)
+- [Troubleshooting](troubleshooting.pdf)
+- [Logging instructions](logging-instructions.docx)
+- [Injector data](injector-data.xls)
+- [Firmware update and new ECU file instructions](Software-and-Firmware/firmware-update-build-ecu-file.md)
+- [Software and firmware archive notes](Software-and-Firmware/README.md)
+
+## Source links that returned HTTP 403
+
+These instructions appeared on ProEFI's accessory-instructions page but could not be fetched from its download host. They are not present as local files.
 
 - CAN Gauge — https://download.proefi.com/Instructions/9403%20-%20ProEFI%20CAN%20Gauge.pdf
 - CAN Keypad — https://download.proefi.com/Instructions/6200-%20CAN%20Keypad%20Instructions.pdf
@@ -48,6 +49,4 @@ These documents are listed on the instructions page and appear relevant, but Pro
 - VR-to-digital converter — https://download.proefi.com/Instructions/9033%20-%20ProEFI%20VR%20to%20Digital%20Converter.pdf
 - ProEFI Logger App instructions — https://download.proefi.com/Instructions/9017%20ProEFI%20Logger%20APP%20instructions%20.pdf
 
-## Notes
-
-The downloaded source files are preserved in their original formats. Verify application compatibility, pin assignments, sensor calibration, and vehicle fitment against the exact ECU, model year, and hardware revision before using them. These files are reference material, not confirmation that a ProEFI ECU or accessory preserves factory functions or is suitable for road use.
+Verify the ECU model, engine configuration, software/firmware version, pin assignments, and hardware revision before using any file. The base calibration packages are starting files, not finished tunes.
