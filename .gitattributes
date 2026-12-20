@@ -2,3 +2,5 @@
 2J/IS300/references/source-archive/** -text -whitespace
 shared/proefi/Software-and-Firmware/Installers/*.exe filter=lfs diff=lfs merge=lfs -text
 shared/proefi/Software-and-Firmware/Installers/*.zip filter=lfs diff=lfs merge=lfs -text
+shared/emublack/Software/*.exe filter=lfs diff=lfs merge=lfs -text
+shared/emublack/Manuals/*.pdf filter=lfs diff=lfs merge=lfs -text

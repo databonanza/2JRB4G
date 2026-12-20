@@ -10,3 +10,7 @@ This section contains ProEFI material relevant to Mitsubishi Eclipse/Talon and E
 - [Evo 8/9 Pro128 package](references/proefi/Mitsubishi-Eclipse/Firmware-Related/ADKARA_EVO_ProEFI128_firmware_and_calibration.zip)
 
 The Evo package contains production firmware, a DLL, and an Evo base calibration. It is not a substitute for the Eclipse/Talon production firmware, whose public ProEFI URL currently returns 404.
+
+## EMU Black
+
+[EMU Black Evo 8 4G63T base map and adapter wiring](EmuBlack/README.md). Eclipse/Talon applications are not implied by the Evo materials.
