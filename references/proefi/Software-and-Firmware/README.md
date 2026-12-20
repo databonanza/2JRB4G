@@ -1,5 +1,14 @@
 # ProEFI software and firmware archive notes
 
+## Current direct official downloads
+
+The download buttons can be bypassed by using their direct links on ProEFI's download host. Checked on 2026-12-20 with ranged GET requests; both returned the expected file type and bytes.
+
+- V5.37 installer: [ProEFI_Setup537.exe](https://download.proefi.com/ProEFI_Setup537.exe) — 129,703,013 bytes.
+- V6.63 installer: [proefi_setup.zip](https://download.proefi.com/proefi_setup.zip) — 213,367,877 bytes.
+
+These current binaries were not captured by the Internet Archive. The links above are on ProEFI's own download host, not third-party mirrors.
+
 ## Archived ECU software installer
 
 The Internet Archive has one captured ECU software installer:
@@ -8,7 +17,7 @@ The Internet Archive has one captured ECU software installer:
 - Captured size: 115,504,180 bytes
 - Internet Archive CDX digest: `C3A4JU5RGVOZYB3J7YNPLM7KIAWTZRWQ`
 
-This is a legacy V4 installer, not the current V6.63 software. The Internet Archive captures of ProEFI's software page link `proefi_setup.zip` (V6.63) and `ProEFI_Setup537.exe` (V5.37), but the installer binaries themselves have no archived captures. V4 is too old to use directly with V6 firmware.
+This is a legacy V4 installer, not the current V6.63 software. The Internet Archive captures of ProEFI's software page link `proefi_setup.zip` (V6.63) and `ProEFI_Setup537.exe` (V5.37), but the installer binaries themselves have no archived captures. Their direct official links are currently reachable as listed above. V4 is too old to use directly with V6 firmware.
 
 ## ECU firmware and calibration availability
 
