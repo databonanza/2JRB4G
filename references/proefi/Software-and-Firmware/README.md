@@ -37,7 +37,7 @@ This is a legacy V4 installer, not the current V6.63 software. The Internet Arch
 
 The [ProEFI programming guide](programming-your-ecu.pdf) and [Offline ECU File guide](offline-ecu-file.docx) in this folder describe the update/build process. These guides were already present in the repository from the earlier ProEFI documentation request; I found no Internet Archive captures for their current 2025 upload URLs.
 
-The production `.srz` used to build a new ECU programming file is distinct from an `.xcal` calibration. Community documentation confirms the workflow is **Create ECU File** → select the matching production SRZ → select the updated Xcal → save a new ECU file. Pro48 and Pro128 production SRZs differ. I found no public Pro128 production SRZ download to archive; ProEFI's public instruction PDFs are pinout/install documents, and the forum reference says production files are available through customer access. See [the SRZ search and build notes](firmware-update-build-ecu-file.md#srz-files-found-and-availability).
+The production firmware/application file is distinct from an `.xcal` calibration. ProEFI's live vehicle page provides official ZIP packages containing production `.pro128` files, DLLs, and calibrations. The IS300 package is archived in the Lexus section; an Evo package is in the Mitsubishi section and is not Eclipse firmware. See [the production firmware search and build notes](firmware-update-build-ecu-file.md#production-firmware-files-found).
 
 1. Confirm the ECU type and the correct application firmware. The included Lexus package's firmware file is for Pro128; do not use a Pro48 firmware file with a Pro128 ECU.
 2. Open the existing calibration in Offline mode, make the needed changes, and save a new `.xcal` under a new filename.
